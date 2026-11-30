@@ -52,7 +52,7 @@
     },
     "SecretFutureEQ4": {
       "name": "Secret Future EQ 4",
-      "version": "4.0.4",
+      "version": "4.0.6",
       "groups": {
         "Neu": [
           "Try it free for 14 days, with no account and no payment details. After the trial the sound passes through unchanged and your settings stay.",
@@ -62,6 +62,10 @@
           "Your own bands can be dynamic, soloed, or work on left, right, mid or side."
         ],
         "Besser": [
+          "A calmer light look in neutral grey, easy on the eyes in bright rooms.",
+          "A more compact band menu: filter types with small curve pictures, switches for Dynamic, Sidechain, Band and Solo, and Stereo, L, R, M and S in one row.",
+          "One calm look in grey, white and orange, in the dark and the light look: no more blue.",
+          "Update notices without symbols: an important update shows an orange bar.",
           "Capture runs until you click Stop and shows the running time.",
           "More room for the graph: the lower bar shrinks while no band is selected.",
           "Dragging a range line now takes effect right away.",
@@ -69,6 +73,7 @@
           "Calmer colours in the graph."
         ],
         "Behoben": [
+          "The Auto-Gain help now says exactly what it does: it keeps the loudness close to the input.",
           "Capture no longer ends silently: without sound you see a hint to play your track.",
           "At the smallest window size, the undo arrow no longer sits on top of the A / B / C buttons.",
           "The help window now shows the curve colours you really see in the graph.",
@@ -84,6 +89,10 @@
           "Eigene Bänder können dynamisch arbeiten, solo laufen oder nur links, rechts, in der Mitte oder auf den Seiten wirken."
         ],
         "Besser": [
+          "Ein ruhigerer heller Look in neutralem Grau, angenehm auch in hellen Räumen.",
+          "Kompakteres Band-Menü: Filtertypen mit kleinen Kurvenbildern, Schalter für Dynamic, Sidechain, Band und Solo, dazu Stereo, L, R, M und S in einer Zeile.",
+          "Ein ruhiger Look in Grau, Weiß und Orange, im dunklen und im hellen Look: kein Blau mehr.",
+          "Update-Hinweise ohne Symbole: Ein wichtiges Update zeigt einen orangen Balken.",
           "Die Aufnahme läuft, bis du auf Stopp klickst, und zeigt die laufende Zeit.",
           "Mehr Platz für den Graph: Die untere Leiste wird schmal, solange kein Band gewählt ist.",
           "Das Ziehen einer Bereichslinie wirkt jetzt sofort.",
@@ -91,6 +100,7 @@
           "Ruhigere Farben im Graph."
         ],
         "Behoben": [
+          "Die Auto-Gain-Hilfe sagt jetzt genau, was es tut: Es hält die Lautheit nah am Eingang.",
           "Die Aufnahme endet nicht mehr still: Ohne Ton siehst du den Hinweis, deinen Track abzuspielen.",
           "Bei der kleinsten Fenstergröße liegt der Rückgängig-Pfeil nicht mehr über den Knöpfen A / B / C.",
           "Das Hilfe-Fenster zeigt jetzt die Kurvenfarben, die du im Graph wirklich siehst.",
