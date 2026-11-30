@@ -111,8 +111,9 @@ paragraph.appendChild(document.createTextNode(match[3])); return paragraph;
 var privacy = linkedParagraph(approved.privacy, 'privacy_url', home + 'privacy/#free-download');
 var license = linkedParagraph(approved.license, 'license_url', root + (language === 'de' ? 'de/' : '') + 'eula/');
 var status = node('p', '', 'free-download-status');
+status.id = 'free-status-' + id; address.setAttribute('aria-describedby', status.id);
 status.setAttribute('role', 'status'); status.setAttribute('aria-live', 'polite'); status.setAttribute('aria-atomic', 'true');
-[controls, notice, choice, help, privacy, license, status].forEach(function (part) { form.appendChild(part); });
+[controls, status, notice, choice, help, privacy, license].forEach(function (part) { form.appendChild(part); });
 var busy = false;
 function show(message, state) {
 status.textContent = message; keepWords(status); form.dataset.state = state;
