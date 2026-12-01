@@ -52,9 +52,10 @@
     },
     "SecretFutureEQ4": {
       "name": "Secret Future EQ 4",
-      "version": "4.0.6",
+      "version": "4.0.7",
       "groups": {
         "Neu": [
+          "Seven languages: English, German, French, Spanish, Portuguese (Brazil), Japanese and Simplified Chinese.",
           "Try it free for 14 days, with no account and no payment details. After the trial the sound passes through unchanged and your settings stay.",
           "Free for everyone who owns Secret Future EQ 2: your key unlocks it.",
           "Dynamic Match keeps your sound close to the reference while the music plays.",
@@ -62,6 +63,9 @@
           "Your own bands can be dynamic, soloed, or work on left, right, mid or side."
         ],
         "Besser": [
+          "Calmer settings: window size, language and default Q show their choices only when you click them.",
+          "Display and Match settings now share the same calm look: switches, short choice rows and clear sections.",
+          "The three symbols at the top right now share one size, one line and one style.",
           "A calmer light look in neutral grey, easy on the eyes in bright rooms.",
           "A more compact band menu: filter types with small curve pictures, switches for Dynamic, Sidechain, Band and Solo, and Stereo, L, R, M and S in one row.",
           "One calm look in grey, white and orange, in the dark and the light look: no more blue.",
@@ -73,6 +77,9 @@
           "Calmer colours in the graph."
         ],
         "Behoben": [
+          "The band menu always stays fully visible, also after pressing Escape.",
+          "The lower bar no longer shows through the settings, in every tab, look and window size.",
+          "Help & guide now follows the light look.",
           "The Auto-Gain help now says exactly what it does: it keeps the loudness close to the input.",
           "Capture no longer ends silently: without sound you see a hint to play your track.",
           "At the smallest window size, the undo arrow no longer sits on top of the A / B / C buttons.",
@@ -82,6 +89,7 @@
       },
       "groups_de": {
         "Neu": [
+          "Sieben Sprachen: Englisch, Deutsch, Französisch, Spanisch, Portugiesisch (Brasilien), Japanisch und vereinfachtes Chinesisch.",
           "14 Tage kostenlos testen, ohne Konto und ohne Zahlungsdaten. Nach der Testzeit läuft der Ton unverändert durch, deine Einstellungen bleiben.",
           "Gratis für alle, die Secret Future EQ 2 haben: Dein Schlüssel schaltet es frei.",
           "Der dynamische Abgleich hält deinen Klang nah an der Referenz, während die Musik läuft.",
@@ -89,6 +97,9 @@
           "Eigene Bänder können dynamisch arbeiten, solo laufen oder nur links, rechts, in der Mitte oder auf den Seiten wirken."
         ],
         "Besser": [
+          "Ruhigere Einstellungen: Fenstergröße, Sprache und Standard-Q zeigen ihre Auswahl erst nach einem Klick.",
+          "Die Reiter Anzeige und Match haben jetzt denselben ruhigen Look: Schalter, kurze Auswahlreihen und klare Abschnitte.",
+          "Die drei Symbole oben rechts haben jetzt dieselbe Größe, dieselbe Linie und denselben Stil.",
           "Ein ruhigerer heller Look in neutralem Grau, angenehm auch in hellen Räumen.",
           "Kompakteres Band-Menü: Filtertypen mit kleinen Kurvenbildern, Schalter für Dynamic, Sidechain, Band und Solo, dazu Stereo, L, R, M und S in einer Zeile.",
           "Ein ruhiger Look in Grau, Weiß und Orange, im dunklen und im hellen Look: kein Blau mehr.",
@@ -100,6 +111,9 @@
           "Ruhigere Farben im Graph."
         ],
         "Behoben": [
+          "Das Band-Menü bleibt immer ganz sichtbar, auch nach Escape.",
+          "Die untere Leiste scheint in keinem Reiter, Look und keiner Fenstergröße mehr durch die Einstellungen.",
+          "Hilfe & Anleitung folgt jetzt dem hellen Look.",
           "Die Auto-Gain-Hilfe sagt jetzt genau, was es tut: Es hält die Lautheit nah am Eingang.",
           "Die Aufnahme endet nicht mehr still: Ohne Ton siehst du den Hinweis, deinen Track abzuspielen.",
           "Bei der kleinsten Fenstergröße liegt der Rückgängig-Pfeil nicht mehr über den Knöpfen A / B / C.",
