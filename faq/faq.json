@@ -4389,13 +4389,13 @@
         "zh-CN": "Secret Future EQ 4 能做什么？"
       },
       "answer": {
-        "de": "Es bringt deinen Klang näher an eine Referenz, die du wählst. Referenz wählen, Track abspielen und Secret Match drücken: 26 Bänder passen deinen Klang an. Die Stärke bestimmt, wie weit es geht, Match % zeigt, wie nah du bist. Eigene Bänder kannst du zusätzlich setzen.",
-        "en": "It moves your sound towards a reference you choose. Pick a reference, play your track and press Secret Match: 26 bands adjust your sound. Amount sets how far it goes, Match % shows how close you are. You can add your own bands on top.",
-        "es": "Acerca tu sonido a una referencia que tú eliges. Elige una referencia, reproduce tu pista y pulsa Secret Match: 26 bandas ajustan tu sonido. Amount define hasta dónde llega y Match % muestra lo cerca que estás. Además puedes añadir tus propias bandas.",
-        "fr": "Il rapproche ton son d’une référence que tu choisis. Choisis une référence, lance ton morceau et appuie sur Secret Match : 26 bandes ajustent ton son. Amount règle jusqu’où aller, Match % montre à quel point tu es proche. Tu peux ajouter tes propres bandes en plus.",
-        "ja": "選んだリファレンスに音を近づけます。リファレンスを選び、トラックを再生して Secret Match を押すと、26 のバンドが音を調整します。Amount で効きの強さを決め、Match % でどれだけ近いかが分かります。自分のバンドを追加することもできます。",
-        "pt-BR": "Ele aproxima seu som de uma referência que você escolhe. Escolha uma referência, toque sua faixa e aperte Secret Match: 26 bandas ajustam seu som. Amount define até onde vai, e Match % mostra o quanto você está perto. Você também pode adicionar suas próprias bandas.",
-        "zh-CN": "它让你的声音靠近你选择的参考。选择参考，播放你的音轨，按下 Secret Match：26 个频段会调整你的声音。Amount 决定调整的程度，Match % 显示你有多接近。你还可以额外添加自己的频段。"
+        "de": "Es bringt deinen Klang näher an eine Referenz, die du wählst. Referenz wählen, Track abspielen und Secret Match drücken: Dein Klang rückt näher an die Referenz. Die Stärke bestimmt, wie weit es geht, Match % zeigt, wie nah du bist. Eigene Bänder kannst du zusätzlich setzen.",
+        "en": "It moves your sound towards a reference you choose. Pick a reference, play your track and press Secret Match: your sound moves towards it. Amount sets how far it goes, Match % shows how close you are. You can add your own bands on top.",
+        "es": "Acerca tu sonido a una referencia que tú eliges. Elige una referencia, reproduce tu pista y pulsa Secret Match: tu sonido se acerca a ella. Amount define hasta dónde llega y Match % muestra lo cerca que estás. Además puedes añadir tus propias bandas.",
+        "fr": "Il rapproche ton son d’une référence que tu choisis. Choisis une référence, lance ton morceau et appuie sur Secret Match : ton son s’en rapproche. Amount règle jusqu’où aller, Match % montre à quel point tu es proche. Tu peux ajouter tes propres bandes en plus.",
+        "ja": "選んだリファレンスに音を近づけます。リファレンスを選び、トラックを再生して Secret Match を押すと、音がリファレンスに近づきます。Amount で効きの強さを決め、Match % でどれだけ近いかが分かります。自分のバンドを追加することもできます。",
+        "pt-BR": "Ele aproxima seu som de uma referência que você escolhe. Escolha uma referência, toque sua faixa e aperte Secret Match: seu som se aproxima dela. Amount define até onde vai, e Match % mostra o quanto você está perto. Você também pode adicionar suas próprias bandas.",
+        "zh-CN": "它让你的声音靠近你选择的参考。选择参考，播放你的音轨，按下 Secret Match，你的声音就会靠近参考。Amount 决定调整的程度，Match % 显示你有多接近。你还可以额外添加自己的频段。"
       },
       "terms": {
         "de": [
