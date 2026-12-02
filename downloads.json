@@ -74,8 +74,8 @@
   },
   "control_center": {
     "enabled": true,
-    "mac": "/files/Secret-Control-Center-1.2.1.dmg",
+    "mac": "/files/Secret-Control-Center-1.2.3.dmg",
     "bonus_until": "2026-12-01",
-    "version": "1.2.1"
+    "version": "1.2.3"
   }
 }
