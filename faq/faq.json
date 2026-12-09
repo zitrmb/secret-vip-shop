@@ -4581,13 +4581,13 @@
         "zh-CN": "Secret Future EQ 4 支持哪些格式和系统？"
       },
       "answer": {
-        "de": "Mac: VST3, AU und CLAP, macOS 12 oder neuer, Apple Silicon und Intel. Windows: VST3 und CLAP, Windows 10 und 11, 64 Bit.",
-        "en": "Mac: VST3, AU and CLAP, macOS 12 or newer, Apple Silicon and Intel. Windows: VST3 and CLAP, Windows 10 and 11, 64-bit.",
-        "es": "Mac: VST3, AU y CLAP, macOS 12 o posterior, Apple Silicon e Intel. Windows: VST3 y CLAP, Windows 10 y 11, 64 bits.",
-        "fr": "Mac : VST3, AU et CLAP, macOS 12 ou plus récent, Apple Silicon et Intel. Windows : VST3 et CLAP, Windows 10 et 11, 64 bits.",
-        "ja": "Mac：VST3、AU、CLAP、macOS 12 以降、Apple Silicon と Intel。Windows：VST3、CLAP、Windows 10 と 11（64 ビット）。",
-        "pt-BR": "Mac: VST3, AU e CLAP, macOS 12 ou mais recente, Apple Silicon e Intel. Windows: VST3 e CLAP, Windows 10 e 11, 64 bits.",
-        "zh-CN": "Mac：VST3、AU 和 CLAP，macOS 12 或更新版本，Apple Silicon 和 Intel。Windows：VST3 和 CLAP，Windows 10 和 11，64 位。"
+        "de": "Mac: VST3 und AU, macOS 12 oder neuer, Apple Silicon und Intel. Windows: VST3, Windows 10 und 11, 64 Bit.",
+        "en": "Mac: VST3 and AU, macOS 12 or newer, Apple Silicon and Intel. Windows: VST3, Windows 10 and 11, 64-bit.",
+        "es": "Mac: VST3 y AU, macOS 12 o posterior, Apple Silicon e Intel. Windows: VST3, Windows 10 y 11, 64 bits.",
+        "fr": "Mac : VST3 et AU, macOS 12 ou plus récent, Apple Silicon et Intel. Windows : VST3, Windows 10 et 11, 64 bits.",
+        "ja": "Mac：VST3、AU、macOS 12 以降、Apple Silicon と Intel。Windows：VST3、Windows 10 と 11（64 ビット）。",
+        "pt-BR": "Mac: VST3 e AU, macOS 12 ou mais recente, Apple Silicon e Intel. Windows: VST3, Windows 10 e 11, 64 bits.",
+        "zh-CN": "Mac：VST3 和 AU，macOS 12 或更新版本，Apple Silicon 和 Intel。Windows：VST3，Windows 10 和 11，64 位。"
       },
       "terms": {
         "de": [
@@ -4659,6 +4659,390 @@
         ],
         "zh-CN": [
           "Secret Future EQ 4 可以在几台电脑上使用？"
+        ]
+      }
+    },
+    {
+      "id": "sfe4-tip-1",
+      "product": "SecretFutureEQ4",
+      "sources": [
+        "site/plugins/future-eq-4/index.html"
+      ],
+      "question": {
+        "de": "Wie mache ich aus Lieblingssongs eigene Referenzen?",
+        "en": "How do I turn my favourite songs into references?",
+        "es": "¿Cómo convierto mis canciones favoritas en referencias?",
+        "fr": "Comment transformer mes morceaux préférés en références ?",
+        "ja": "お気に入りの曲をリファレンスにするには？",
+        "pt-BR": "Como transformo minhas músicas favoritas em referências?",
+        "zh-CN": "如何把喜欢的歌曲变成参考？"
+      },
+      "answer": {
+        "de": "Vergleiche deinen Gesang mit echtem Gesang statt mit einem ganzen Mix. Ableton Live 12.3 Suite, Logic Pro 11 auf Apple Silicon, FL Studio 21.2 ab Producer Edition, Studio One Pro 7, Cubase Pro 15, Pro Tools 2026.11 und die Beta von Bitwig Studio 6.2 mit aktivem Upgrade Plan trennen einen Song in Gesang, Drums, Bass und Rest. Exportiere die Teile, die du brauchst, als Audiodatei und lade eine davon in Secret Future EQ 4. REAPER hat keine eingebaute Trennung. Nutze nur Songs, die du rechtmäßig besitzt, etwa gekaufte. Getrennte Spuren bleiben privat als deine eigene Referenz: Veröffentliche sie nie und gib sie nie weiter.",
+        "en": "Compare vocal with vocal. Ableton Live 12.3 Suite, Logic Pro 11 on Apple silicon, FL Studio 21.2 Producer Edition or higher, Studio One Pro 7, Cubase Pro 15, Pro Tools 2026.11 and Bitwig Studio 6.2 beta with an active upgrade plan split songs into vocals, drums, bass and the rest. Export the parts you need and load one into Secret Future EQ 4. REAPER has no built-in splitter. Only use songs you legally own, like ones you bought. Keep split tracks private as your own reference; never publish or share them.",
+        "es": "Compara tu voz con una voz real, no con una mezcla entera. Ableton Live 12.3 Suite, Logic Pro 11 en Apple silicon, FL Studio 21.2 desde Producer Edition, Studio One Pro 7, Cubase Pro 15, Pro Tools 2026.11 y la beta de Bitwig Studio 6.2 con un Upgrade Plan activo separan una canción en voz, batería, bajo y resto. Exporta las partes que necesitas como archivos de audio y carga una en Secret Future EQ 4. REAPER no trae separación integrada. Usa solo canciones que tengas legalmente, por ejemplo compradas. Guarda las pistas separadas solo para ti, como referencia personal: nunca las publiques ni las compartas.",
+        "fr": "Compare ta voix à une vraie voix, pas à un mix entier. Ableton Live 12.3 Suite, Logic Pro 11 sur Apple silicon, FL Studio 21.2 à partir de Producer Edition, Studio One Pro 7, Cubase Pro 15, Pro Tools 2026.11 et la bêta de Bitwig Studio 6.2 avec un Upgrade Plan actif séparent un morceau en voix, batterie, basse et reste. Exporte les parties dont tu as besoin en fichiers audio et charges-en un dans Secret Future EQ 4. REAPER n’a pas de séparation intégrée. N’utilise que des morceaux que tu possèdes légalement, par exemple achetés. Garde les pistes séparées pour toi, comme référence personnelle : ne les publie et ne les partage jamais.",
+        "ja": "ミックス全体ではなく、本物のボーカルと自分のボーカルを比べられます。Ableton Live 12.3 Suite、Logic Pro 11（Apple silicon）、FL Studio 21.2 Producer Edition 以上、Studio One Pro 7、Cubase Pro 15、Pro Tools 2026.11、Bitwig Studio 6.2 ベータ（アップグレードプランが有効な場合）では、曲をボーカル、ドラム、ベース、その他に分離できます。必要なパートをオーディオファイルとして書き出し、Secret Future EQ 4 に読み込みます。REAPER には分離機能が内蔵されていません。使うのは、購入した曲など正規に所有している曲だけにしてください。分離したトラックは自分専用のリファレンスとして手元に置き、公開したり人に渡したりしないでください。",
+        "pt-BR": "Compare sua voz com uma voz de verdade, não com uma mix inteira. Ableton Live 12.3 Suite, Logic Pro 11 em Apple silicon, FL Studio 21.2 a partir da Producer Edition, Studio One Pro 7, Cubase Pro 15, Pro Tools 2026.11 e o beta do Bitwig Studio 6.2 com um Upgrade Plan ativo separam uma música em voz, bateria, baixo e resto. Exporte as partes de que você precisa como arquivos de áudio e carregue uma no Secret Future EQ 4. O REAPER não tem separação integrada. Use só músicas que você tem legalmente, por exemplo compradas. Guarde as faixas separadas só para você, como referência pessoal: nunca as publique nem compartilhe.",
+        "zh-CN": "让你的人声和真正的人声比较，而不是和整首混音比较。Ableton Live 12.3 Suite、Logic Pro 11（Apple 芯片）、FL Studio 21.2 Producer Edition 及以上、Studio One Pro 7、Cubase Pro 15、Pro Tools 2026.11 以及拥有有效升级计划的 Bitwig Studio 6.2 测试版，都能把歌曲分离成人声、鼓、贝斯和其余部分。把需要的部分导出为音频文件，再载入 Secret Future EQ 4。REAPER 没有内置分离功能。只使用你合法拥有的歌曲，例如购买的歌曲。分离出的音轨只作为你自己的私人参考，绝不要发布或分享给他人。"
+      },
+      "terms": {
+        "de": [
+          "Wie mache ich aus Lieblingssongs eigene Referenzen?"
+        ],
+        "en": [
+          "How do I turn my favourite songs into references"
+        ],
+        "es": [
+          "¿Cómo convierto mis canciones favoritas en referencias?"
+        ],
+        "fr": [
+          "Comment transformer mes morceaux préférés en références ?"
+        ],
+        "ja": [
+          "お気に入りの曲をリファレンスにするには？"
+        ],
+        "pt-BR": [
+          "Como transformo minhas músicas favoritas em referências?"
+        ],
+        "zh-CN": [
+          "如何把喜欢的歌曲变成参考？"
+        ]
+      }
+    },
+    {
+      "id": "sfe4-tip-2",
+      "product": "SecretFutureEQ4",
+      "sources": [
+        "site/plugins/future-eq-4/index.html"
+      ],
+      "question": {
+        "de": "Wie halte ich meine Referenzen in Ordnung?",
+        "en": "How do I keep my references organised?",
+        "es": "¿Cómo mantengo ordenadas mis referencias?",
+        "fr": "Comment garder mes références bien rangées ?",
+        "ja": "リファレンスを整理しておくには？",
+        "pt-BR": "Como mantenho minhas referências organizadas?",
+        "zh-CN": "如何整理我的参考文件？"
+      },
+      "answer": {
+        "de": "Mit einer aufgeräumten Sammlung findest du den passenden Klang in Sekunden. Lege Ordner für Gesang, Drums und Instrumentals an. Für ein Instrumental fasst du alle Stems außer dem Gesang zusammen, nicht nur den Rest-Stem, damit Bass und Drums drin bleiben. Benenne jede Datei nach Songteil und Klang, zum Beispiel „Refrain – heller Pop-Gesang“. Deine Lieblingsreferenz speicherst du als Kurve in Meine Kurven, so ist sie im nächsten Mix nur einen Klick entfernt.",
+        "en": "With a tidy library you find the right sound in seconds. Make folders for vocals, drums and instrumentals. For an instrumental, bounce all stems except the vocals together, not just the “Other” stem, so bass and drums stay in. Name each file by song part and sound, for example “Chorus – bright pop vocal”. Save your favourite reference as a curve in My Curves, so it is one click away in your next mix.",
+        "es": "Con una biblioteca ordenada encuentras el sonido adecuado en segundos. Crea carpetas para voces, baterías e instrumentales. Para un instrumental, junta todos los stems excepto la voz, no solo el stem «Otros», así el bajo y la batería se quedan. Nombra cada archivo según la parte de la canción y el sonido, por ejemplo «Estribillo – voz pop brillante». Guarda tu referencia favorita como curva en Mis curvas y estará a un clic en tu próxima mezcla.",
+        "fr": "Avec une bibliothèque bien rangée, tu trouves le bon son en quelques secondes. Crée des dossiers pour les voix, les batteries et les instrumentaux. Pour un instrumental, regroupe tous les stems sauf la voix, pas seulement le stem « Autres », pour garder la basse et la batterie. Nomme chaque fichier selon la partie du morceau et le son, par exemple « Refrain – voix pop brillante ». Enregistre ta référence préférée comme courbe dans Mes courbes : elle sera à un clic dans ton prochain mix.",
+        "ja": "整理されたライブラリがあれば、合う音が数秒で見つかります。ボーカル、ドラム、インストのフォルダを作りましょう。インストを作るときは「その他」のステムだけでなく、ボーカル以外のすべてのステムをまとめると、ベースとドラムも残ります。ファイル名には曲のパートと音の特徴を入れます（例：「サビ – 明るいポップボーカル」）。お気に入りのリファレンスはカーブとして My Curves に保存しておけば、次のミックスでワンクリックで呼び出せます。",
+        "pt-BR": "Com uma biblioteca organizada você acha o som certo em segundos. Crie pastas para vozes, baterias e instrumentais. Para um instrumental, junte todos os stems menos a voz, não só o stem “Outros”, assim baixo e bateria continuam lá. Dê a cada arquivo o nome da parte da música e do som, por exemplo “Refrão – voz pop brilhante”. Salve sua referência favorita como curva em Minhas curvas e ela fica a um clique na próxima mix.",
+        "zh-CN": "整理好的参考库能让你几秒钟就找到合适的声音。为人声、鼓和伴奏分别建文件夹。制作伴奏时，把除人声外的所有分轨合在一起，而不只是“其余”分轨，这样贝斯和鼓都会保留。按歌曲段落和音色给文件命名，例如“副歌 – 明亮的流行人声”。把最喜欢的参考作为曲线保存在“我的曲线”中，下次混音只需点一下。"
+      },
+      "terms": {
+        "de": [
+          "Wie halte ich meine Referenzen in Ordnung?"
+        ],
+        "en": [
+          "How do I keep my references organised"
+        ],
+        "es": [
+          "¿Cómo mantengo ordenadas mis referencias?"
+        ],
+        "fr": [
+          "Comment garder mes références bien rangées ?"
+        ],
+        "ja": [
+          "リファレンスを整理しておくには？"
+        ],
+        "pt-BR": [
+          "Como mantenho minhas referências organizadas?"
+        ],
+        "zh-CN": [
+          "如何整理我的参考文件？"
+        ]
+      }
+    },
+    {
+      "id": "sfe4-tip-3",
+      "product": "SecretFutureEQ4",
+      "sources": [
+        "site/plugins/future-eq-4/index.html"
+      ],
+      "question": {
+        "de": "Welches Dateiformat ist am besten für Referenzen?",
+        "en": "Which file format is best for my references?",
+        "es": "¿Qué formato de archivo es mejor para mis referencias?",
+        "fr": "Quel format de fichier choisir pour mes références ?",
+        "ja": "リファレンスに最適なファイル形式は？",
+        "pt-BR": "Qual formato de arquivo é melhor para minhas referências?",
+        "zh-CN": "参考文件用哪种格式最好？"
+      },
+      "answer": {
+        "de": "Fang mit der besten Fassung der Aufnahme an, die du findest. Wähle WAV oder AIFF; beide sind unkomprimiert. FLAC ist verlustfrei und kleiner, dieselbe Aufnahme eignet sich als FLAC also genauso. Exportiere auch deine getrennten Stems als WAV. Eine MP3 wird nicht besser, wenn du sie in WAV umwandelst, denn was verloren ist, bleibt verloren. Such dann lieber eine bessere Quelle.",
+        "en": "Start with the best copy of the recording you can find. Pick WAV or AIFF; both are uncompressed. FLAC is lossless and smaller, so the same recording works just as well as FLAC. Export your split stems as WAV too. An MP3 does not get better when you convert it to WAV, because what was lost stays lost. Look for a better source instead.",
+        "es": "Empieza con la mejor copia de la grabación que encuentres. Elige WAV o AIFF; los dos son sin compresión. FLAC es sin pérdidas y ocupa menos, así que la misma grabación en FLAC funciona igual de bien. Exporta también tus stems separados en WAV. Un MP3 no mejora al convertirlo a WAV, porque lo que se perdió sigue perdido. Mejor busca una fuente de más calidad.",
+        "fr": "Pars de la meilleure version de l’enregistrement que tu trouves. Choisis WAV ou AIFF ; les deux sont non compressés. Le FLAC est sans perte et plus léger : le même enregistrement en FLAC convient tout aussi bien. Exporte aussi tes stems séparés en WAV. Un MP3 ne s’améliore pas quand tu le convertis en WAV, car ce qui est perdu reste perdu. Cherche plutôt une meilleure source.",
+        "ja": "手に入る中で一番良い音源から始めましょう。WAV か AIFF を選びます。どちらも非圧縮です。FLAC はロスレスでサイズが小さく、同じ録音なら FLAC でも同じように使えます。分離したステムも WAV で書き出してください。MP3 を WAV に変換しても音は良くなりません。失われた部分は戻らないので、より良い音源を探しましょう。",
+        "pt-BR": "Comece pela melhor cópia da gravação que você encontrar. Escolha WAV ou AIFF; os dois são sem compressão. O FLAC é sem perdas e menor, então a mesma gravação em FLAC funciona tão bem quanto. Exporte também seus stems separados em WAV. Um MP3 não melhora quando você converte para WAV, porque o que se perdeu continua perdido. Procure uma fonte melhor.",
+        "zh-CN": "先找到这段录音能拿到的最好版本。选择 WAV 或 AIFF，两者都是无压缩格式。FLAC 是无损格式，体积更小，同一段录音用 FLAC 效果一样好。分离出的分轨也请导出为 WAV。把 MP3 转成 WAV 并不会让音质变好，丢失的部分无法找回，所以请寻找更好的音源。"
+      },
+      "terms": {
+        "de": [
+          "Welches Dateiformat ist am besten für Referenzen?"
+        ],
+        "en": [
+          "Which file format is best for my references"
+        ],
+        "es": [
+          "¿Qué formato de archivo es mejor para mis referencias?"
+        ],
+        "fr": [
+          "Quel format de fichier choisir pour mes références ?"
+        ],
+        "ja": [
+          "リファレンスに最適なファイル形式は？"
+        ],
+        "pt-BR": [
+          "Qual formato de arquivo é melhor para minhas referências?"
+        ],
+        "zh-CN": [
+          "参考文件用哪种格式最好？"
+        ]
+      }
+    },
+    {
+      "id": "sfe4-tip-4",
+      "product": "SecretFutureEQ4",
+      "sources": [
+        "site/plugins/future-eq-4/index.html"
+      ],
+      "question": {
+        "de": "Warum vergleiche ich Refrain mit Refrain?",
+        "en": "Why should I compare chorus with chorus?",
+        "es": "¿Por qué comparar estribillo con estribillo?",
+        "fr": "Pourquoi comparer refrain avec refrain ?",
+        "ja": "サビはサビと比べるのはなぜ？",
+        "pt-BR": "Por que comparar refrão com refrão?",
+        "zh-CN": "为什么要拿副歌和副歌比较？"
+      },
+      "answer": {
+        "de": "Ähnlich arrangierte Teile lassen sich besser vergleichen. Nimm nicht einfach immer die lauteste Stelle, sondern vergleiche Refrain mit Refrain und Strophe mit Strophe. Schneide deine Referenzdatei vor dem Export auf den passenden Abschnitt. Dann loopst du denselben Teil deines Tracks, drückst Secret Match und hörst hin. Leg dir je Songteil eine eigene Referenz an, etwa „Refrain“ und „Strophe“.",
+        "en": "Parts that are arranged alike are easier to compare. Rather than always taking the loudest moment, compare chorus with chorus and verse with verse. Trim your reference file to the matching section before you export it. Then loop the same part of your own track, press Secret Match and listen. Keep one reference per song part, like “Chorus” and “Verse”.",
+        "es": "Las partes con un arreglo parecido se comparan mejor. En vez de tomar siempre el momento más fuerte, compara estribillo con estribillo y estrofa con estrofa. Recorta el archivo de referencia a la sección que corresponde antes de exportarlo. Después pon en bucle la misma parte de tu pista, pulsa Secret Match y escucha. Ten una referencia para cada parte, como «Estribillo» y «Estrofa».",
+        "fr": "Des parties arrangées de façon semblable se comparent plus facilement. Au lieu de prendre toujours le passage le plus fort, compare refrain avec refrain et couplet avec couplet. Coupe ton fichier de référence sur la section correspondante avant de l’exporter. Ensuite, mets en boucle la même partie de ton morceau, appuie sur Secret Match et écoute. Garde une référence par partie, par exemple « Refrain » et « Couplet ».",
+        "ja": "アレンジが似たパート同士のほうが比べやすくなります。いつも一番大きい箇所を選ぶのではなく、サビはサビと、Aメロ（ヴァース）はAメロと比べましょう。書き出す前に、リファレンスファイルを対応するセクションに切り出しておきます。次に自分のトラックの同じパートをループ再生し、Secret Match を押して聴きます。「サビ」「Aメロ」のように、パートごとにリファレンスを用意しておくと便利です。",
+        "pt-BR": "Partes com arranjo parecido são mais fáceis de comparar. Em vez de pegar sempre o trecho mais alto, compare refrão com refrão e estrofe com estrofe. Corte o arquivo de referência no trecho correspondente antes de exportar. Depois coloque em loop a mesma parte da sua faixa, aperte Secret Match e ouça. Tenha uma referência para cada parte, como “Refrão” e “Estrofe”.",
+        "zh-CN": "编曲相似的段落更容易比较。不要总是选最响的地方，而是副歌对副歌、主歌对主歌。导出前，先把参考文件剪到对应的段落。然后循环播放你自己音轨的相同段落，按下 Secret Match 再仔细听。可以为每个段落各准备一个参考，比如“副歌”和“主歌”。"
+      },
+      "terms": {
+        "de": [
+          "Warum vergleiche ich Refrain mit Refrain?"
+        ],
+        "en": [
+          "Why should I compare chorus with chorus"
+        ],
+        "es": [
+          "¿Por qué comparar estribillo con estribillo?"
+        ],
+        "fr": [
+          "Pourquoi comparer refrain avec refrain ?"
+        ],
+        "ja": [
+          "サビはサビと比べるのはなぜ？"
+        ],
+        "pt-BR": [
+          "Por que comparar refrão com refrão?"
+        ],
+        "zh-CN": [
+          "为什么要拿副歌和副歌比较？"
+        ]
+      }
+    },
+    {
+      "id": "sfe4-tip-5",
+      "product": "SecretFutureEQ4",
+      "sources": [
+        "site/plugins/future-eq-4/index.html"
+      ],
+      "question": {
+        "de": "Warum gleiche ich vor dem Vergleich die Lautheit an?",
+        "en": "Why should I match loudness before I compare?",
+        "es": "¿Por qué igualar el volumen antes de comparar?",
+        "fr": "Pourquoi égaliser le volume avant de comparer ?",
+        "ja": "比べる前に音量をそろえるのはなぜ？",
+        "pt-BR": "Por que igualar o volume antes de comparar?",
+        "zh-CN": "为什么比较前要先对齐响度？"
+      },
+      "answer": {
+        "de": "Lauter klingt fast immer besser, darum täuscht ein Pegelsprung dein Ohr. Bring Referenz und Track vor dem Vergleich auf eine ähnliche Abhörlautstärke. Schalte Auto-Gain ein, damit auch das An- und Ausschalten des EQ fair bleibt. Dann stellst du die Stärke nach Gehör ein und hörst auf, sobald dein Track richtig klingt, nicht erst, wenn Match % am höchsten ist.",
+        "en": "Louder almost always sounds better, so a level jump can fool your ears. Before you compare, set your reference and your track to a similar listening level. Switch on Auto-Gain, so turning the EQ on and off stays fair. Then set Amount by ear and stop as soon as your track sounds right, not when Match % is highest.",
+        "es": "Lo más fuerte casi siempre suena mejor, así que un salto de nivel engaña al oído. Antes de comparar, pon la referencia y tu pista a un volumen de escucha parecido. Activa Auto-Gain para que encender y apagar el EQ siga siendo justo. Luego ajusta Cantidad de oído y para en cuanto tu pista suene bien, no cuando Match % esté más alto.",
+        "fr": "Plus fort sonne presque toujours mieux, donc un saut de niveau trompe l’oreille. Avant de comparer, mets ta référence et ton morceau à un volume d’écoute semblable. Active Auto-Gain pour qu’allumer et couper l’EQ reste équitable. Règle ensuite Quantité à l’oreille et arrête-toi dès que ton morceau sonne juste, pas quand Match % est au plus haut.",
+        "ja": "大きい音はほぼ必ず良く聴こえるので、音量差に耳がだまされます。比べる前に、リファレンスと自分のトラックを同じくらいの聴感音量にそろえましょう。Auto-Gain をオンにすれば、EQ のオン・オフも公平に比べられます。適用量は耳で決め、Match % が最大になったときではなく、トラックが良く聴こえた時点で止めます。",
+        "pt-BR": "Mais alto quase sempre soa melhor, então um salto de nível engana o ouvido. Antes de comparar, deixe a referência e sua faixa num volume de escuta parecido. Ligue o Auto-Gain para que ligar e desligar o EQ continue justo. Depois ajuste a Quantidade de ouvido e pare assim que sua faixa soar certa, não quando o Match % estiver mais alto.",
+        "zh-CN": "更响的声音几乎总是听起来更好，所以音量差会骗过你的耳朵。比较前，先把参考和你的音轨调到相近的监听音量。打开 Auto-Gain，这样开关 EQ 时的对比也保持公平。然后凭耳朵调节应用量，一旦音轨听起来对了就停，而不是等 Match % 最高时才停。"
+      },
+      "terms": {
+        "de": [
+          "Warum gleiche ich vor dem Vergleich die Lautheit an?"
+        ],
+        "en": [
+          "Why should I match loudness before I compare"
+        ],
+        "es": [
+          "¿Por qué igualar el volumen antes de comparar?"
+        ],
+        "fr": [
+          "Pourquoi égaliser le volume avant de comparer ?"
+        ],
+        "ja": [
+          "比べる前に音量をそろえるのはなぜ？"
+        ],
+        "pt-BR": [
+          "Por que igualar o volume antes de comparar?"
+        ],
+        "zh-CN": [
+          "为什么比较前要先对齐响度？"
+        ]
+      }
+    },
+    {
+      "id": "sfe4-tip-6",
+      "product": "SecretFutureEQ4",
+      "sources": [
+        "site/plugins/future-eq-4/index.html"
+      ],
+      "question": {
+        "de": "Wie prüfe ich einen getrennten Stem vor dem Angleichen?",
+        "en": "How do I check a split stem before matching?",
+        "es": "¿Cómo reviso un stem separado antes de igualar?",
+        "fr": "Comment vérifier un stem séparé avant de l’utiliser ?",
+        "ja": "分離したステムを使う前に確認するには？",
+        "pt-BR": "Como confiro um stem separado antes de igualar?",
+        "zh-CN": "匹配前如何检查分离出的分轨？"
+      },
+      "answer": {
+        "de": "Trennreste können den Vergleich verfälschen, darum prüfe jeden Stem vorher. Hör ihn solo und achte auf Reste anderer Instrumente, Löcher und einen wässrig flatternden Klang. Bass kann nach der Trennung dumpfer klingen als eine echte Solo-Bassspur, nimm ihn also nur, wenn er sauber klingt. Ist ein Teil nicht sauber, nimm einen anderen Abschnitt, einen anderen Song oder einen Original-Stem.",
+        "en": "Leftovers from splitting can skew the comparison, so check each stem first. Solo it and listen for bits of other instruments, gaps and a watery, fluttering sound. Bass can sound duller after splitting than a real solo bass track, so use it only when it sounds clean. If a part is not clean, pick another section, another song or an original stem.",
+        "es": "Los restos de la separación pueden falsear la comparación, así que revisa antes cada stem. Escúchalo en solo y busca restos de otros instrumentos, huecos y un sonido acuoso que tiembla. El bajo puede sonar más apagado tras la separación que una pista de bajo real en solo, así que úsalo solo si suena limpio. Si una parte no está limpia, elige otra sección, otra canción o un stem original.",
+        "fr": "Les restes de séparation peuvent fausser la comparaison, alors vérifie d’abord chaque stem. Écoute-le en solo et repère les restes d’autres instruments, les trous et un son aqueux qui flotte. Après séparation, la basse peut sonner plus terne qu’une vraie piste de basse en solo : ne la prends que si elle sonne propre. Si une partie n’est pas propre, choisis une autre section, un autre morceau ou un stem original.",
+        "ja": "分離の残りかすがあると、比較が正しくできなくなることがあるので、先に各ステムを確かめましょう。ソロで聴き、ほかの楽器の混じり、音の抜け、水っぽく揺れる音がないか確かめます。ベースは分離すると、本物のソロのベーストラックよりこもって聴こえることがあるので、きれいなときだけ使います。きれいでなければ、別のセクション、別の曲、またはオリジナルのステムを選びましょう。",
+        "pt-BR": "Restos da separação podem distorcer a comparação, então confira cada stem antes. Ouça em solo e preste atenção em restos de outros instrumentos, buracos e um som aguado e tremido. O baixo pode soar mais abafado depois da separação do que uma faixa de baixo real em solo, então use só se soar limpo. Se uma parte não estiver limpa, escolha outro trecho, outra música ou um stem original.",
+        "zh-CN": "分离残留可能让比较失真，所以先检查每条分轨。单独试听，注意是否有其他乐器的残留、空洞，以及水声般的颤动感。分离后的贝斯可能比真正的独奏贝斯轨更闷，所以只在听起来干净时才用。如果某部分不够干净，就换一个段落、换一首歌，或使用原始分轨。"
+      },
+      "terms": {
+        "de": [
+          "Wie prüfe ich einen getrennten Stem vor dem Angleichen?"
+        ],
+        "en": [
+          "How do I check a split stem before matching"
+        ],
+        "es": [
+          "¿Cómo reviso un stem separado antes de igualar?"
+        ],
+        "fr": [
+          "Comment vérifier un stem séparé avant de l’utiliser ?"
+        ],
+        "ja": [
+          "分離したステムを使う前に確認するには？"
+        ],
+        "pt-BR": [
+          "Como confiro um stem separado antes de igualar?"
+        ],
+        "zh-CN": [
+          "匹配前如何检查分离出的分轨？"
+        ]
+      }
+    },
+    {
+      "id": "sfe4-tip-7",
+      "product": "SecretFutureEQ4",
+      "sources": [
+        "site/plugins/future-eq-4/index.html"
+      ],
+      "question": {
+        "de": "Wie gebe ich meinem Vocal-Bus den letzten Schliff?",
+        "en": "How do I give my vocal bus the final polish?",
+        "es": "¿Cómo doy el último retoque a mi bus de voces?",
+        "fr": "Comment donner la touche finale à mon bus voix ?",
+        "ja": "ボーカルバスに最後の仕上げをするには？",
+        "pt-BR": "Como dou o acabamento final no meu bus de voz?",
+        "zh-CN": "如何为人声总线做最后润色？"
+      },
+      "answer": {
+        "de": "Setz Secret Future EQ 4 als Letztes auf deinen Vocal-Bus, nach allem anderen, als Feinschliff. Lade eine passende Gesangsreferenz, starte mit wenig Stärke und hör im ganzen Mix gegen, nicht nur solo. Soll der EQ verändern, worauf dein Kompressor reagiert, gehört er stattdessen vor den Kompressor. Auf deinem Drum-Bus klappt das genauso mit einer Drum-Referenz.",
+        "en": "Put Secret Future EQ 4 last on your vocal bus, after everything else, for the final polish. Load a matching vocal reference, start with a low Amount and listen in the full mix, not only solo. If you want the EQ to change what your compressor reacts to, place it before the compressor instead. The same works on your drum bus with a drum reference.",
+        "es": "Pon Secret Future EQ 4 al final de tu bus de voces, después de todo lo demás, como último retoque. Carga una referencia de voz que encaje, empieza con poca Cantidad y escucha en la mezcla completa, no solo en solo. Si quieres que el EQ cambie aquello a lo que reacciona tu compresor, colócalo antes del compresor. Lo mismo funciona en tu bus de batería con una referencia de batería.",
+        "fr": "Place Secret Future EQ 4 en dernier sur ton bus voix, après tout le reste, comme touche finale. Charge une référence vocale adaptée, commence avec peu de Quantité et écoute dans le mix complet, pas seulement en solo. Si tu veux que l’EQ change ce à quoi ton compresseur réagit, place-le plutôt avant le compresseur. Ça marche pareil sur ton bus batterie avec une référence de batterie.",
+        "ja": "仕上げとして、Secret Future EQ 4 をボーカルバスの一番最後、ほかのすべての処理の後に入れましょう。合うボーカルのリファレンスを読み込み、適用量は少なめから始めて、ソロだけでなくミックス全体で聴いて確かめます。コンプレッサーの反応の仕方まで EQ で変えたい場合は、コンプレッサーの前に入れます。ドラムバスでも、ドラムのリファレンスを使えば同じように使えます。",
+        "pt-BR": "Coloque o Secret Future EQ 4 por último no seu bus de voz, depois de todo o resto, como acabamento final. Carregue uma referência de voz que combine, comece com pouca Quantidade e ouça na mix completa, não só em solo. Se você quer que o EQ mude aquilo a que o seu compressor reage, coloque antes do compressor. O mesmo funciona no bus de bateria com uma referência de bateria.",
+        "zh-CN": "把 Secret Future EQ 4 放在人声总线的最后，在所有其他处理之后做最后润色。载入一个合适的人声参考，应用量从低开始，并在完整混音中聆听，而不只是独奏。如果你希望 EQ 改变压缩器的反应方式，就把它放在压缩器之前。在鼓总线上配合鼓参考，也同样适用。"
+      },
+      "terms": {
+        "de": [
+          "Wie gebe ich meinem Vocal-Bus den letzten Schliff?"
+        ],
+        "en": [
+          "How do I give my vocal bus the final polish"
+        ],
+        "es": [
+          "¿Cómo doy el último retoque a mi bus de voces?"
+        ],
+        "fr": [
+          "Comment donner la touche finale à mon bus voix ?"
+        ],
+        "ja": [
+          "ボーカルバスに最後の仕上げをするには？"
+        ],
+        "pt-BR": [
+          "Como dou o acabamento final no meu bus de voz?"
+        ],
+        "zh-CN": [
+          "如何为人声总线做最后润色？"
+        ]
+      }
+    },
+    {
+      "id": "sfe4-tip-8",
+      "product": "SecretFutureEQ4",
+      "sources": [
+        "site/plugins/future-eq-4/index.html"
+      ],
+      "question": {
+        "de": "Wie zähme ich Schärfe, die kommt und geht?",
+        "en": "How do I tame harshness that comes and goes?",
+        "es": "¿Cómo domo una aspereza que va y viene?",
+        "fr": "Comment dompter une dureté qui va et vient ?",
+        "ja": "出たり消えたりする耳障りさを抑えるには？",
+        "pt-BR": "Como domo uma aspereza que vai e volta?",
+        "zh-CN": "如何驯服时有时无的刺耳感？"
+      },
+      "answer": {
+        "de": "Der dynamische Abgleich kann einzelne scharfe Wörter oder Töne sanfter klingen lassen. Schalte ihn ein, halte die Stärke niedrig und begrenze ihn auf den Bereich, in dem die Schärfe sitzt. Hör laute und leise Stellen ab. Vergleiche dann bei gleicher Lautheit mit ausgeschaltetem Abgleich und behalte, was natürlicher klingt.",
+        "en": "Dynamic Match can make single harsh words or notes sound softer. Switch it on, keep the amount low and limit it to the area where the harshness sits. Listen to loud and quiet passages. Then compare with Dynamic Match off at the same loudness and keep whichever sounds more natural.",
+        "es": "Dynamic Match puede hacer que palabras o notas ásperas sueltas suenen más suaves. Actívalo, mantén la cantidad baja y limítalo a la zona donde está la aspereza. Escucha pasajes fuertes y suaves. Después compáralo con Dynamic Match apagado al mismo volumen y quédate con lo que suene más natural.",
+        "fr": "Dynamic Match peut adoucir certains mots ou certaines notes trop durs. Active-le, garde une quantité faible et limite-le à la zone où se trouve la dureté. Écoute les passages forts et doux. Compare ensuite avec Dynamic Match coupé au même volume et garde ce qui sonne le plus naturel.",
+        "ja": "Dynamic Match で、一部の耳障りな言葉や音を柔らかく聴かせられることがあります。オンにして量は少なめにし、耳障りさが出る範囲に限定しましょう。大きい部分と静かな部分の両方を聴きます。最後に同じ音量で Dynamic Match オフと比べ、より自然に聴こえる方を選びます。",
+        "pt-BR": "O Dynamic Match pode deixar palavras ou notas ásperas isoladas mais suaves. Ligue, mantenha a quantidade baixa e limite à região onde a aspereza está. Ouça trechos altos e baixos. Depois compare com o Dynamic Match desligado no mesmo volume e fique com o que soar mais natural.",
+        "zh-CN": "Dynamic Match 可以让个别刺耳的字词或音符听起来更柔和。打开它，把量调低，并限制在刺耳感所在的区域。分别听响亮和安静的段落。最后在相同响度下与关闭 Dynamic Match 的效果对比，保留听起来更自然的那个。"
+      },
+      "terms": {
+        "de": [
+          "Wie zähme ich Schärfe, die kommt und geht?"
+        ],
+        "en": [
+          "How do I tame harshness that comes and goes"
+        ],
+        "es": [
+          "¿Cómo domo una aspereza que va y viene?"
+        ],
+        "fr": [
+          "Comment dompter une dureté qui va et vient ?"
+        ],
+        "ja": [
+          "出たり消えたりする耳障りさを抑えるには？"
+        ],
+        "pt-BR": [
+          "Como domo uma aspereza que vai e volta?"
+        ],
+        "zh-CN": [
+          "如何驯服时有时无的刺耳感？"
         ]
       }
     },

@@ -1,5 +1,6 @@
 // BENUTZT-WENN: eine Seite von plugins.secret.vip Filme, Hell/Dunkel oder Einblendungen zeigt (alle Seiten laden es).
 // Poster zuerst; Video erst sichtbar und nach dem Laden der Seite; Handy 720p; reduzierte Bewegung oder Datensparen = nur Poster.
+// Sprachliste: Escape und Klick daneben schließen sie (Grundfunktion ohne Skript über <details>).
 (function () {
   'use strict';
   var doc = document.documentElement;
@@ -43,6 +44,20 @@
     paintToggle();
   }
 
+  // Sprachliste (data-lang-switch, natives <details>): Escape schließt und gibt den Fokus an den Knopf zurück,
+  // ein Klick daneben oder Fokus außerhalb schließt sie ebenfalls.
+  Array.prototype.forEach.call(document.querySelectorAll('details[data-lang-switch]'), function (menu) {
+    var summary = menu.querySelector('summary');
+    summary.setAttribute('aria-haspopup', 'true');
+    function sync() { summary.setAttribute('aria-expanded', menu.open ? 'true' : 'false'); }
+    menu.addEventListener('toggle', sync); sync();
+    menu.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && menu.open) { menu.open = false; summary.focus(); e.preventDefault(); }
+    });
+    document.addEventListener('click', function (e) { if (menu.open && !menu.contains(e.target)) menu.open = false; });
+    menu.addEventListener('focusout', function (e) { if (menu.open && e.relatedTarget && !menu.contains(e.relatedTarget)) menu.open = false; });
+  });
+
   // Einmalcode (?code=) und Kampagne bleiben beim Wechsel zu Shop- und Produktseiten erhalten.
   var query = new URLSearchParams(location.search);
   var code = query.get('code') || '';
@@ -65,8 +80,54 @@
     Array.prototype.forEach.call(reveal, function (el) { el.classList.add('is-in'); });
   }
 
+  // Titel-Film (Startseite, data-hero-film): Standbild sofort (Bild mit fetchpriority high); der kleine Film (80-160 KB) wird
+  // angefragt, sobald die Seite gelesen ist (cinema.js läuft mit defer), und blendet erst beim ersten Bild weich ein,
+  // nie bei reduzierter Bewegung oder Datensparen; schmal die kleine Fassung; Pause-Knopf mit festem Namen, Zustand nur über aria-pressed, sichtbar nur, solange er läuft.
+  var heroVideo = document.querySelector('video[data-hero-film]');
+  var heroPause = document.querySelector('[data-hero-pause]');
+  if (heroVideo) {
+    var heroHeld = false, heroSeen = true;
+    var heroSmall = matchMedia('(max-width: 900px)');
+    var heroOk = function () { return !reduce.matches && !saveData && !heroHeld && heroSeen; };
+    var heroPlay = function () {
+      if (!heroOk()) return;
+      if (!heroVideo.dataset.ready) {
+        Array.prototype.forEach.call(heroVideo.querySelectorAll('source'), function (s) {
+          s.src = (heroSmall.matches && s.dataset.srcSmall) || s.dataset.src;
+        });
+        heroVideo.dataset.ready = '1';
+        heroVideo.load();
+      }
+      var p = heroVideo.play();
+      if (p && p.catch) p.catch(function () {});
+    };
+    var heroStop = function () { if (heroVideo.dataset.ready) heroVideo.pause(); };
+    heroVideo.addEventListener('playing', function () {
+      heroVideo.parentNode.classList.add('playing');
+      if (heroPause && !reduce.matches) heroPause.hidden = false;
+    });
+    heroPlay();
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function (entries) {
+        heroSeen = entries[0].isIntersecting;
+        if (heroSeen) heroPlay(); else heroStop();
+      }).observe(heroVideo.parentNode);
+    }
+    if (heroPause) heroPause.addEventListener('click', function () {
+      heroHeld = !heroHeld;
+      if (heroHeld) heroStop(); else heroPlay();
+      heroPause.setAttribute('aria-pressed', heroHeld ? 'true' : 'false');
+      heroPause.querySelector('[data-icon="pause"]').hidden = heroHeld;
+      heroPause.querySelector('[data-icon="play"]').hidden = !heroHeld;
+    });
+    reduce.addEventListener && reduce.addEventListener('change', function () {
+      if (reduce.matches) { heroStop(); heroVideo.parentNode.classList.remove('playing'); if (heroPause) heroPause.hidden = true; }
+      else heroPlay();
+    });
+  }
+
   // Filme
-  var films = Array.prototype.slice.call(document.querySelectorAll('[data-film]'));
+  var films =Array.prototype.slice.call(document.querySelectorAll('[data-film]'));
   if (!films.length) return;
   var paused = false, loaded = document.readyState === 'complete';
   var button = document.querySelector('[data-motion-toggle]');
@@ -108,8 +169,8 @@
       paused = !paused;
       films.forEach(function (f) { if (paused) stop(f); else start(f); });
       button.setAttribute('aria-pressed', paused ? 'true' : 'false');
-      var de = doc.lang === 'de';
-      button.querySelector('span').textContent = paused ? (de ? 'Film abspielen' : 'Play film') : (de ? 'Film anhalten' : 'Pause film');
+      var de = doc.lang === 'de', label = button.querySelector('span');
+      if (label) label.textContent = paused ? (de ? 'Film abspielen' : 'Play film') : (de ? 'Film anhalten' : 'Pause film');
     });
   }
   reduce.addEventListener && reduce.addEventListener('change', function () {
