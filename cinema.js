@@ -12,37 +12,45 @@
   // Hell / Dunkel: ohne Wahl ist die Seite dunkel (Standard, auch bei hellem System); die gespeicherte Wahl gilt seitenweit.
   try { var saved = localStorage.getItem('svp-theme'); if (saved === 'light' || saved === 'dark') doc.dataset.theme = saved; } catch (e) {}
   function isDark() { return doc.dataset.theme !== 'light'; }
-  var icons = {
-    dark: '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M13.5 9.5A5.5 5.5 0 0 1 6.5 2.5a5.5 5.5 0 1 0 7 7z"/></svg>',
-    light: '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="8" cy="8" r="3"/><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3 3l1.4 1.4M11.6 11.6L13 13M3 13l1.4-1.4M11.6 4.4L13 3"/></svg>'
-  };
-  // The switch sits beside the link row, not inside it: on phones the row scrolls and fades out at the edge.
-  var nav = document.querySelector('nav .links');
-  var toggle = document.querySelector('[data-theme-toggle]');
-  if (!toggle && nav) {
-    toggle = document.createElement('button');
-    toggle.type = 'button'; toggle.className = 'theme-switch'; toggle.setAttribute('data-theme-toggle', '');
-    nav.parentNode.appendChild(toggle);
+  // The switch sits in the footer and style.css pins it to the lower left corner; its sun and moon come with the page
+  // (site_chrome_shared.py), style.css shows the one that leads to the other look. Here: the click and the spoken name.
+  function nameToggle(button) {
+    var d = button.dataset;
+    button.setAttribute('aria-label', isDark() ? (d.ariaLight || 'Switch to light appearance') : (d.ariaDark || 'Switch to dark appearance'));
   }
-  // Words come from the switch itself (data-light, data-dark, data-aria-*: tools/legal/site-chrome.json per page language).
-  function paintToggle() {
-    if (!toggle) return;
-    var dark = isDark(), d = toggle.dataset;
-    var span = document.createElement('span');
-    span.textContent = dark ? (d.light || 'Light') : (d.dark || 'Dark');
-    toggle.innerHTML = dark ? icons.light : icons.dark;
-    toggle.appendChild(span);
-    toggle.setAttribute('aria-label', dark ? (d.ariaLight || 'Switch to light appearance') : (d.ariaDark || 'Switch to dark appearance'));
-  }
-  if (toggle) {
-    toggle.addEventListener('click', function () {
+  Array.prototype.forEach.call(document.querySelectorAll('[data-theme-toggle]'), function (button) {
+    button.addEventListener('click', function () {
       var next = isDark() ? 'light' : 'dark';
       doc.dataset.theme = next;
       try { localStorage.setItem('svp-theme', next); } catch (e) {}
-      paintToggle();
+      nameToggle(button);
     });
-    paintToggle();
+    nameToggle(button);
+  });
+
+  // Scrolled or at the top: one class on <html>. The scroll hint of the title leaves with it, and the soft lower edge
+  // of narrow windows arrives (style.css). A dark title that still reaches under the pinned switch sets .on-stage; the home
+  // title (.hero) ends in the page ground itself. Read at most once per frame.
+  var scrollWaiting = false, stage = document.querySelector('.stage:not(.hero)');
+  function markScroll() {
+    scrollWaiting = false;
+    doc.classList.toggle('is-scrolled', window.scrollY > 24);
+    if (stage) doc.classList.toggle('on-stage', stage.getBoundingClientRect().bottom > window.innerHeight - 36);
   }
+  window.addEventListener('resize', markScroll);
+  window.addEventListener('scroll', function () {
+    if (!scrollWaiting) { scrollWaiting = true; requestAnimationFrame(markScroll); }
+  }, { passive: true });
+  markScroll();
+
+  // Main button of a title (.cta): its light follows the pointer along the glass; style.css eases it.
+  Array.prototype.forEach.call(document.querySelectorAll('a.cta'), function (cta) {
+    cta.addEventListener('pointermove', function (e) {
+      var box = cta.getBoundingClientRect();
+      cta.style.setProperty('--glow-x', (100 * (e.clientX - box.left) / box.width).toFixed(1) + '%');
+    });
+    cta.addEventListener('pointerleave', function () { cta.style.removeProperty('--glow-x'); });
+  });
 
   // Sprachliste (data-lang-switch, natives <details>): Escape schließt und gibt den Fokus an den Knopf zurück,
   // ein Klick daneben oder Fokus außerhalb schließt sie ebenfalls.

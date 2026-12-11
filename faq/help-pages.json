@@ -2,23 +2,18 @@
   "version": 1,
   "pages": {
     "SecretFutureEQ4": "secret-future-eq-4/",
+    "SecretParametricEQ": "secret-parametric-eq/",
+    "SecretAnalyserBeta": "secret-analyser-beta/",
+    "SVPEQ4Beta": "secret-future-eq-2-beta/",
+    "SecretFutureEQ3Beta": "secret-future-eq-3-beta/",
     "SVPEQ4": "secret-future-eq-2/",
     "SecretNotes": "secret-notes/",
     "AudioNormaliser": "audio-normaliser/",
     "SecretAnalyser": "secret-analyser/",
     "SecretDynamicsRelease": "secret-dynamics/",
-    "SecretDynamics3Dev": "secret-dynamics/",
-    "SecretParametricEQ": "secret-parametric-eq/",
-    "SecretAnalyserBeta": "secret-analyser-beta/",
-    "SVPEQ4Beta": "secret-future-eq-2-beta/",
-    "SecretFutureEQ3Beta": "secret-future-eq-3-beta/"
+    "SecretDynamics3Dev": "secret-dynamics/"
   },
   "listed": {
-    "SecretFutureEQ4": "secret-future-eq-4/",
-    "SVPEQ4": "secret-future-eq-2/",
-    "SecretNotes": "secret-notes/",
-    "AudioNormaliser": "audio-normaliser/",
-    "SecretAnalyser": "secret-analyser/",
-    "SecretDynamics3Dev": "secret-dynamics/"
+    "SecretFutureEQ4": "secret-future-eq-4/"
   }
 }

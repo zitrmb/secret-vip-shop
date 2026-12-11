@@ -26,6 +26,7 @@
     },
     "SVPEQ4": {
       "name": "Secret Future EQ 2",
+      "withdrawn": true,
       "price_eur": 129,
       "launch_eur": 39,
       "price_id": "pri_01m3asnf9p65n69ef4h3ca3wmc",
@@ -43,6 +44,7 @@
     },
     "SecretNotes": {
       "name": "Secret Notes",
+      "withdrawn": true,
       "price_eur": 0,
       "kind": "free",
       "summary": "Keep project notes beside your music in the DAW. A notes.secret.vip account is needed to sync notes.",
@@ -58,6 +60,7 @@
     },
     "AudioNormaliser": {
       "name": "Audio Normaliser",
+      "withdrawn": true,
       "price_eur": 0,
       "kind": "free",
       "summary": "Normalise audio files to a consistent level in a desktop app.",
@@ -76,6 +79,7 @@
     },
     "SecretAnalyser": {
       "name": "Secret Analyser",
+      "withdrawn": true,
       "price_eur": 0,
       "kind": "free",
       "page": "plugins/analyser/",
@@ -92,6 +96,7 @@
     },
     "SecretDynamicsRelease": {
       "name": "Secret Dynamics",
+      "withdrawn": true,
       "price_eur": 129,
       "launch_eur": 39,
       "price_id": "pri_01m68ck575rgms0qg6xjtr4kzg",
