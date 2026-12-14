@@ -26,11 +26,11 @@
       "mac": "https://github.com/zitrmb/secret-vip-updates/releases/download/audio-normaliser-1.10.1/Secret-Audio-Normaliser-1.10.1-Mac.zip",
       "mac_version": "1.10.1",
       "mac_sha256": "796a79ecde743a662aa2f94273467531e61f73b19d63f9af128ef32e4e0d0126",
-      "win": "https://github.com/zitrmb/secret-vip-updates/releases/download/audio-normaliser-1.10.0/Secret-Audio-Normaliser-1.10.0-Windows.exe",
-      "win_version": "1.10.0",
-      "win_sha256": "378c8bdbf8b31da3b49930068bf3352ed8e22c875336809d18671a8fa0969194",
-      "win_source_commit": "d6514f2f7e07f2d76f38bf51acc0459fefa9f12d",
-      "win_build_run": "44916456903"
+      "win": "https://github.com/zitrmb/secret-vip-updates/releases/download/audio-normaliser-1.10.1/Secret-Audio-Normaliser-1.10.1-Windows.exe",
+      "win_version": "1.10.1",
+      "win_sha256": "c250916b656eaf12bd5249fcce1928222bdb612377bfd148e059321b818bdbb4",
+      "win_source_commit": "f575bb3b667f3cb3a250c2643aba1b0c378a8e12",
+      "win_build_run": "49283451902"
     },
     "SecretAnalyser": {
       "name": "Secret Analyser",
