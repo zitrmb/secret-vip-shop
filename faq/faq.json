@@ -4663,6 +4663,126 @@
       }
     },
     {
+      "id": "sfe4-windows-smartscreen",
+      "product": "SecretFutureEQ4",
+      "sources": [
+        "site/download/index.html"
+      ],
+      "question": {
+        "de": "Windows zeigt beim Start des Secret-Future-EQ-4-Installers „Der Computer wurde durch Windows geschützt“. Was tue ich?",
+        "en": "Windows shows “Windows protected your PC” when I start the Secret Future EQ 4 installer. What do I do?",
+        "fr": "Windows affiche « Windows a protégé votre ordinateur » au lancement du programme d’installation de Secret Future EQ 4. Que faire ?",
+        "es": "Windows muestra «Windows protegió su PC» al iniciar el instalador de Secret Future EQ 4. ¿Qué hago?",
+        "ja": "Secret Future EQ 4のインストーラーを起動すると「WindowsによってPCが保護されました」と表示されます。どうすればよいですか？",
+        "pt-BR": "O Windows mostra “O Windows protegeu o computador” ao abrir o instalador do Secret Future EQ 4. O que faço?",
+        "zh-CN": "启动 Secret Future EQ 4 安装程序时，Windows 显示“Windows 已保护你的电脑”。该怎么办？"
+      },
+      "answer": {
+        "de": "Da unser Windows-Installer noch nicht digital signiert ist, kann Windows SmartScreen zuerst nachfragen. Klicke auf „Weitere Informationen“ und dann auf „Trotzdem ausführen“. Mach das nur mit der Datei, die du über den Download-Link aus deinem Kauf oder von der offiziellen Download-Seite geladen hast.",
+        "en": "Because our Windows installer is not digitally signed yet, Windows SmartScreen may ask first. Click “More info”, then “Run anyway”. Only do this with the file you got from the download link provided with your purchase or from the official download page.",
+        "fr": "Comme notre programme d’installation Windows n’est pas encore signé numériquement, Windows SmartScreen peut d’abord demander une confirmation. Cliquez sur « Informations complémentaires », puis sur « Exécuter quand même ». Faites-le uniquement avec le fichier obtenu via le lien de téléchargement reçu après votre achat ou depuis la page de téléchargement officielle.",
+        "es": "Como nuestro instalador de Windows aún no tiene firma digital, Windows SmartScreen puede preguntar primero. Haz clic en «Más información» y luego en «Ejecutar de todas formas». Hazlo solo con el archivo del enlace de descarga que recibiste con tu compra o de la página de descarga oficial.",
+        "ja": "Windows版インストーラーにはまだデジタル署名がないため、Windows SmartScreenが確認を求めることがあります。「詳細情報」をクリックしてから「実行」をクリックしてください。購入時に受け取ったダウンロードリンク、または公式ダウンロードページから入手したファイルの場合だけ実行してください。",
+        "pt-BR": "Como nosso instalador para Windows ainda não tem assinatura digital, o Windows SmartScreen pode perguntar primeiro. Clique em “Mais informações” e depois em “Executar assim mesmo”. Faça isso apenas com o arquivo do link de download recebido na compra ou da página oficial de download.",
+        "zh-CN": "由于我们的 Windows 安装程序尚未进行数字签名，Windows SmartScreen 可能会先询问。点击“更多信息”，然后点击“仍要运行”。仅对通过购买时收到的下载链接或官方下载页面获得的文件这样操作。"
+      },
+      "terms": {
+        "de": [
+          "Der Computer wurde durch Windows geschützt",
+          "SmartScreen",
+          "Trotzdem ausführen"
+        ],
+        "en": [
+          "Windows protected your PC",
+          "SmartScreen",
+          "Run anyway"
+        ],
+        "fr": [
+          "Windows a protégé votre ordinateur",
+          "SmartScreen",
+          "Exécuter quand même"
+        ],
+        "es": [
+          "Windows protegió su PC",
+          "SmartScreen",
+          "Ejecutar de todas formas"
+        ],
+        "ja": [
+          "WindowsによってPCが保護されました",
+          "SmartScreen",
+          "実行"
+        ],
+        "pt-BR": [
+          "O Windows protegeu o computador",
+          "SmartScreen",
+          "Executar assim mesmo"
+        ],
+        "zh-CN": [
+          "Windows 已保护你的电脑",
+          "SmartScreen",
+          "仍要运行"
+        ]
+      }
+    },
+    {
+      "id": "sfe4-windows-smart-app-control",
+      "product": "SecretFutureEQ4",
+      "sources": [
+        "site/download/index.html"
+      ],
+      "question": {
+        "de": "Windows blockiert Secret Future EQ 4 oder meine Musiksoftware findet es nicht. Woran kann das liegen?",
+        "en": "Windows blocks Secret Future EQ 4 or my music software cannot find it. What could cause this?",
+        "fr": "Windows bloque Secret Future EQ 4 ou mon logiciel de musique ne le trouve pas. Quelle peut en être la cause ?",
+        "es": "Windows bloquea Secret Future EQ 4 o mi software de música no lo encuentra. ¿A qué puede deberse?",
+        "ja": "WindowsがSecret Future EQ 4をブロックするか、音楽ソフトで見つかりません。原因は何ですか？",
+        "pt-BR": "O Windows bloqueia o Secret Future EQ 4 ou meu software de música não o encontra. O que pode ser?",
+        "zh-CN": "Windows 阻止了 Secret Future EQ 4，或者我的音乐软件找不到它。可能是什么原因？"
+      },
+      "answer": {
+        "de": "Unter Windows 11 kann die intelligente App-Steuerung (Smart App Control) Programme und Plugins ohne digitale Signatur sperren. Anders als bei SmartScreen gibt es hier kein „Trotzdem ausführen“. Sieh in Windows-Sicherheit unter App- und Browsersteuerung nach, ob sie eingeschaltet ist. Das Abschalten verringert den Schutz des ganzen Computers. Schreib uns im Zweifel zuerst an support@secret-audio.com, wir helfen dir.",
+        "en": "On Windows 11, Smart App Control can block programs and plugins without a digital signature. Unlike SmartScreen, there is no “Run anyway” here. In Windows Security, check under App & browser control whether it is turned on. Turning it off lowers the protection of the whole computer. If in doubt, write to us first at support@secret-audio.com, we will help you.",
+        "fr": "Sous Windows 11, le contrôle intelligent des applications (Smart App Control) peut bloquer les programmes et plug-ins sans signature numérique. Contrairement à SmartScreen, il n’y a pas ici de bouton « Exécuter quand même ». Dans Sécurité Windows, vérifiez sous Contrôle des applications et du navigateur s’il est activé. Le désactiver réduit la protection de tout l’ordinateur. En cas de doute, écrivez-nous d’abord à support@secret-audio.com, nous vous aiderons.",
+        "es": "En Windows 11, el control inteligente de aplicaciones (Smart App Control) puede bloquear programas y complementos sin firma digital. A diferencia de SmartScreen, aquí no hay «Ejecutar de todas formas». En Seguridad de Windows, comprueba en Control de aplicaciones y navegador si está activado. Desactivarlo reduce la protección de todo el equipo. Si tienes dudas, escríbenos primero a support@secret-audio.com, te ayudamos.",
+        "ja": "Windows 11では、スマート アプリ コントロール (Smart App Control) がデジタル署名のないプログラムやプラグインをブロックすることがあります。SmartScreenと違い、ここには「実行」ボタンはありません。Windows セキュリティの「アプリとブラウザーの制御」で有効になっているか確認してください。無効にするとコンピューター全体の保護が弱まります。迷ったときは、まず support@secret-audio.com までご連絡ください。サポートいたします。",
+        "pt-BR": "No Windows 11, o Controle Inteligente de Aplicativos (Smart App Control) pode bloquear programas e plugins sem assinatura digital. Diferente do SmartScreen, aqui não há “Executar assim mesmo”. Em Segurança do Windows, verifique em Controle de aplicativos e do navegador se ele está ativado. Desativá-lo reduz a proteção de todo o computador. Em caso de dúvida, escreva primeiro para support@secret-audio.com, nós ajudamos.",
+        "zh-CN": "在 Windows 11 上，智能应用控制 (Smart App Control) 可能会阻止没有数字签名的程序和插件。与 SmartScreen 不同，这里没有“仍要运行”按钮。请在 Windows 安全中心的“应用和浏览器控制”中查看它是否已开启。关闭它会降低整台电脑的保护。如有疑问，请先写信至 support@secret-audio.com，我们会帮助你。"
+      },
+      "terms": {
+        "de": [
+          "Smart App Control",
+          "intelligente App-Steuerung",
+          "Plugin wird nicht gefunden",
+          "Windows blockiert"
+        ],
+        "en": [
+          "Smart App Control",
+          "plugin not found",
+          "Windows blocks plugin"
+        ],
+        "fr": [
+          "Smart App Control",
+          "contrôle intelligent des applications"
+        ],
+        "es": [
+          "Smart App Control",
+          "control inteligente de aplicaciones"
+        ],
+        "ja": [
+          "Smart App Control",
+          "スマート アプリ コントロール"
+        ],
+        "pt-BR": [
+          "Smart App Control",
+          "Controle Inteligente de Aplicativos"
+        ],
+        "zh-CN": [
+          "Smart App Control",
+          "智能应用控制"
+        ]
+      }
+    },
+    {
       "id": "sfe4-tip-1",
       "product": "SecretFutureEQ4",
       "sources": [
