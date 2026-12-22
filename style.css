@@ -34,24 +34,9 @@ a:hover{color:var(--accent-text);text-decoration-color:currentColor}
 
 /* Navigation: dieselbe Leiste auf jeder Seite; schmal stehen alle Links sichtbar auf bis zu zwei Zeilen. */
 nav{display:flex;align-items:center;justify-content:space-between;gap:12px 32px;padding:24px 0;flex-wrap:wrap;position:relative;z-index:5}
-/* Wordmark (owner 2026-12-11, round 2: "nur S orange"): only the S logo carries the signature orange (its colour comes
-   with the file); "ecret Audio" stands in the normal text colour, light on dark, dark on light. The S logo IS the first letter
-   ("S" + "ecret Audio"): it stands on the baseline like a letter, a touch over the capitals, its bars as strong as the
-   letter stems, with the spacing of a normal letter. Its colour comes with the file (inline SVG, site_chrome_shared.py). */
+/* Wordmark (owner 2026-12-22): the full name in plain letters, no logo in place of the S. */
 nav .brand{display:inline-flex;align-items:baseline;font:600 24px/1 var(--sans);letter-spacing:-.015em;color:var(--text);text-decoration:none;white-space:nowrap;padding:8px 0}
-nav .brand-mark{display:block;flex:none;width:auto;height:.8em;margin:0 .05em 0 0}
 nav .brand:hover{color:var(--text)}
-/* Wordmark bar (owner 2026-12-11, round 3; BRAND_BAR in site_chrome_shared.py): an orange bar continues the top stroke of
-   the S to the end of "Secret" (1) or of "Secret Audio" (2). It must not touch a letter: the S grows to 1.02em and the
-   letters step down to 22px, so the bar (86/485 of the S, its top stroke) ends 0.82 S-heights above the baseline, clear of
-   the tallest letters (d, A: 0.75em). Everything is measured from the baseline in em, never from font metrics: .brand-word
-   is as tall as the S (strut), so the bar sits exactly on the S stroke in every font and browser. Same orange as the S,
-   in light and dark; the end is cut at the slant of the S stroke (73/86). */
-nav .brand-barred{--brand-s:1.02em;font-size:22px;isolation:isolate}
-nav .brand-barred .brand-mark{height:var(--brand-s)}
-nav .brand-word{position:relative;display:inline-block;line-height:0;font-style:normal}
-nav .brand-word::before{content:"";display:inline-block;height:var(--brand-s)}
-nav .brand-bar{position:absolute;z-index:-1;top:0;right:0;left:calc(-.05em - var(--brand-s)*168/485);height:calc(var(--brand-s)*86/485);background:#FF9F0A;clip-path:polygon(0 0,100% 0,calc(100% - var(--brand-s)*73/485) 100%,0 100%)}
 nav .links{display:flex;align-items:center;gap:4px 24px;flex-wrap:wrap;margin-left:auto}
 nav .links a{color:var(--muted);text-decoration:none;font-size:16px;font-weight:500;white-space:nowrap;padding:8px 0}
 nav .links a:hover,nav .links a[aria-current]{color:var(--text)}
