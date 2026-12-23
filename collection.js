@@ -91,6 +91,28 @@
     } catch (_) { $('request-note').textContent = T.requestFailed; }
     finally { b.disabled = false; }
   };
+  // The products of a list that a licence opens, newest first.
+  function productsFor(entries, product) {
+    return Object.keys(entries).filter(function (name) { return (entries[name].license_product || name) === product; })
+      .map(function (name) { return entries[name]; }).sort(newerFirst);
+  }
+  // Name and picture come from this purchase, never from the page. Several products, an unknown one or no answer: no card.
+  async function showBought(receipt) {
+    try {
+      var answers = await Promise.all([
+        post('/v1/library', { access: receipt.get('receipt') || '', receipt: true, transaction_id: receipt.get('transaction_id') || '' }),
+        fetch(root + 'downloads.json', { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : {}; })
+      ]);
+      var bought = answers[0].licenses.map(function (license) { return license.product; });
+      if (!bought.length || bought.some(function (product) { return product !== bought[0]; })) return;
+      var found = productsFor(answers[1].plugins || {}, bought[0])[0];
+      if (!found || !found.name) return;
+      var image = safeDownload(found.image);
+      if (image) { $('bought-image').src = image; $('bought-image').hidden = false; }
+      $('bought-name').textContent = found.name;
+      $('bought').hidden = false;
+    } catch (_) {}
+  }
   if ($('reward')) {
     try { sessionStorage.removeItem('svp-paid-receipt'); } catch (_) {}
     var run = 0, pollTimer, delayTimer;
@@ -112,6 +134,7 @@
           var link = new URL(result.collection_url);
           // The server may link either language; the buyer stays in the language of this page.
           if (['https://plugins.secret.vip', 'https://secret-audio.com', location.origin].includes(link.origin) && /^\/([a-z]{2}\/)?licenses\/$/.test(link.pathname)) $('open-library').href = home + 'licenses/' + link.hash;
+          showBought(new URLSearchParams(link.hash.slice(1)));
           $('request').hidden = true;
           return;
         }
@@ -178,8 +201,7 @@
   }
   function card(license) {
     var entries = downloadData.plugins || {};
-    var matches = Object.keys(entries).filter(function (name) { return (entries[name].license_product || name) === license.product; })
-      .map(function (name) { return entries[name]; }).sort(newerFirst);
+    var matches = productsFor(entries, license.product);
     var download = matches[0] || {};
     var group = groups[license.product];
     if (!group) {
