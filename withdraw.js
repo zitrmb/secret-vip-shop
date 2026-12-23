@@ -1,7 +1,7 @@
 /* Cancel contract / Vertrag widerrufen: two steps (enter, confirm).
    Nothing is sent before the person presses the confirm button; that one click posts the details to cfg.endpoint.
    The mailto link and the copy text stay as the fallback without scripts or when sending fails.
-   The server answers ok only after our support inbox got the declaration; mail 'sent' means the buyer receipt went out too. */
+   The server answers ok only after it stored the declaration. The mails follow behind the answer. */
 (function () {
   'use strict';
   var page = document.getElementById('withdraw');

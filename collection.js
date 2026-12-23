@@ -13,6 +13,7 @@
   var LANG = pageLanguage(), home = LANG === 'en' ? root : html.getAttribute('data-home') || root;
   var T = LANG === 'de' ? {
     requested: 'Falls du bei uns gekauft hast, ist der Link per E-Mail unterwegs.',
+    requestBusy: 'Gerade sind viele Anfragen da. Bitte versuch es etwas später noch einmal. Dein Schlüssel steht auch in deiner Kauf-Mail.',
     requestFailed: 'Gerade klappt der Versand nicht. Bitte versuche es gleich noch einmal oder nutze den Support.',
     bought: 'Gekauft. Gehört jetzt dir.', order: 'Deine Bestellung ist da.', license: ' Lizenz', licenses: ' Lizenzen',
     mailed: 'Schlüssel und Beleg sind per E-Mail unterwegs.', mailLater: 'Deine Lizenzen sind bereit. Die Schlüssel-Mail folgt; den Beleg schickt Paddle.',
@@ -30,10 +31,12 @@
     receipt: 'Dein neuer Kauf ist hier. Alle früheren Käufe findest du mit dem persönlichen Link aus deiner Kauf-Mail.',
     empty: 'Deine Sammlung ist noch leer. Bei einem neuen Kauf erscheint dein Plugin hier.',
     openLink: 'Bitte öffne deinen persönlichen Link oder fordere ihn unten an.',
+    again: 'Einen Moment bitte. Deine Sammlung lädt gleich von selbst.',
     unreachable: 'Deine Sammlung ist gerade nicht erreichbar. Bitte nutze deine Kauf-Mail oder versuche es erneut.',
     start: 'Öffne den persönlichen Link aus deiner Kauf-Mail. Oder fordere ihn hier an.'
   } : {
     requested: 'If you bought from us, the link is on its way by email.',
+    requestBusy: 'There are many requests right now. Please try again a little later. Your key is also in your purchase email.',
     requestFailed: 'Sending does not work right now. Please try again in a moment or contact support.',
     bought: 'Purchased. It\'s yours now.', order: 'Your order is here.', license: ' license', licenses: ' licenses',
     mailed: 'Your key and receipt are on their way by email.', mailLater: 'Your licenses are ready. The key email follows; Paddle sends the receipt.',
@@ -51,6 +54,7 @@
     receipt: 'Your new purchase is here. You find all earlier purchases with the personal link from your purchase email.',
     empty: 'Your collection is still empty. After a new purchase, your plugin appears here.',
     openLink: 'Please open your personal link or request it below.',
+    again: 'One moment, please. Your collection loads by itself shortly.',
     unreachable: 'Your collection is not reachable right now. Please use your purchase email or try again.',
     start: 'Open the personal link from your purchase email. Or request it here.'
   };
@@ -88,7 +92,7 @@
     try {
       await post('/v1/library/request', { email: $('email').value.trim() });
       $('request-note').textContent = T.requested;
-    } catch (_) { $('request-note').textContent = T.requestFailed; }
+    } catch (e) { $('request-note').textContent = e.status === 429 ? T.requestBusy : T.requestFailed; }
     finally { b.disabled = false; }
   };
   // The products of a list that a licence opens, newest first.
@@ -120,6 +124,7 @@
     function backShop(on) { var b = $('back-shop'); if (b) b.hidden = !on; }
     async function poll(myRun, started) {
       if (myRun !== run) return;
+      var wait = 3000;
       try {
         var result = await post('/v1/checkout/status', { access: access, transaction_id: params.get('transaction_id') || '' });
         if (myRun !== run) return;
@@ -139,6 +144,7 @@
           return;
         }
       } catch (_) {
+        wait = 8000;
         $('delay-note').hidden = false;
         $('delay-note').textContent = T.notLost;
       }
@@ -149,7 +155,7 @@
         $('delay-note').hidden = false; $('retry').hidden = false; $('request').hidden = false; backShop(true);
         return;
       }
-      pollTimer = setTimeout(function () { poll(myRun, started); }, 3000);
+      pollTimer = setTimeout(function () { poll(myRun, started); }, wait);
     }
     function start() {
       clearTimeout(pollTimer); clearTimeout(delayTimer);
@@ -174,7 +180,7 @@
     window.addEventListener('pagehide', function () { ++run; clearTimeout(pollTimer); clearTimeout(delayTimer); });
     return;
   }
-  var downloadData = {}, offset = 0, loading = false, groups = {};
+  var downloadData = {}, offset = 0, loading = false, groups = {}, tries = 0, againTimer;
   function safeDownload(value) {
     if (!value) return '';
     try {
@@ -259,7 +265,7 @@
     group.article.appendChild(row);
   }
   async function loadCollection() {
-    if (loading) return; loading = true;
+    if (loading) return; loading = true; clearTimeout(againTimer);
     try {
       var result = await post('/v1/library', auth({ offset: offset }));
       $('request').hidden = !receiptMode; $('private-collection').hidden = false;
@@ -267,9 +273,13 @@
       result.licenses.forEach(card); offset = result.next;
       $('next-page').hidden = result.next === null;
       if (!result.licenses.length && !$('plugins').children.length) $('collection-note').textContent = T.empty;
+      tries = 0;
     } catch (e) {
-      $('collection-note').textContent = e.status === 401 ? T.openLink : T.unreachable;
-      $('request').hidden = false;
+      // A busy moment passes: the page asks again by itself, a little later each time.
+      var again = e.status !== 401 && tries < 5;
+      $('collection-note').textContent = e.status === 401 ? T.openLink : again ? T.again : T.unreachable;
+      if (again) againTimer = setTimeout(loadCollection, (4000 << tries++) + Math.random() * 3000);
+      else { tries = 0; $('request').hidden = false; }
     } finally { loading = false; }
   }
   $('next-page').onclick = loadCollection;
@@ -279,12 +289,9 @@
     } catch (_) {}
     var center = downloadData.control_center || {}, link = safeDownload(center.mac);
     if (center.enabled === true && link) { $('control-download').href = link; $('control-download').hidden = false; $('control-soon').hidden = true; }
-    // Promotion ends in Hamburg, not in the browser's chosen timezone.
-    var today = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Berlin' }).format(new Date());
-    $('clipper-promo').hidden = today > (center.bonus_until || '2026-12-31');
     if (access) await loadCollection();
     else $('collection-note').textContent = T.start;
   }
-  window.addEventListener('pagehide', function () { document.querySelectorAll('.key').forEach(function (k) { k.textContent = '•••• •••• •••• ••••'; delete k.dataset.shown; }); });
+  window.addEventListener('pagehide', function () { clearTimeout(againTimer); document.querySelectorAll('.key').forEach(function (k) { k.textContent = '•••• •••• •••• ••••'; delete k.dataset.shown; }); });
   init();
 })();
