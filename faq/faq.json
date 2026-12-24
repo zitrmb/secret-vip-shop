@@ -4389,13 +4389,13 @@
         "zh-CN": "Secret Future EQ 4 能做什么？"
       },
       "answer": {
-        "de": "Es bringt deinen Klang näher an eine Referenz, die du wählst. Referenz wählen, Track abspielen und Secret Match drücken: Dein Klang rückt näher an die Referenz. Die Stärke bestimmt, wie weit es geht, Match % zeigt, wie nah du bist. Eigene Bänder kannst du zusätzlich setzen.",
-        "en": "It moves your sound towards a reference you choose. Pick a reference, play your track and press Secret Match: your sound moves towards it. Amount sets how far it goes, Match % shows how close you are. You can add your own bands on top.",
-        "es": "Acerca tu sonido a una referencia que tú eliges. Elige una referencia, reproduce tu pista y pulsa Secret Match: tu sonido se acerca a ella. Amount define hasta dónde llega y Match % muestra lo cerca que estás. Además puedes añadir tus propias bandas.",
-        "fr": "Il rapproche ton son d’une référence que tu choisis. Choisis une référence, lance ton morceau et appuie sur Secret Match : ton son s’en rapproche. Amount règle jusqu’où aller, Match % montre à quel point tu es proche. Tu peux ajouter tes propres bandes en plus.",
-        "ja": "選んだリファレンスに音を近づけます。リファレンスを選び、トラックを再生して Secret Match を押すと、音がリファレンスに近づきます。Amount で効きの強さを決め、Match % でどれだけ近いかが分かります。自分のバンドを追加することもできます。",
-        "pt-BR": "Ele aproxima seu som de uma referência que você escolhe. Escolha uma referência, toque sua faixa e aperte Secret Match: seu som se aproxima dela. Amount define até onde vai, e Match % mostra o quanto você está perto. Você também pode adicionar suas próprias bandas.",
-        "zh-CN": "它让你的声音靠近你选择的参考。选择参考，播放你的音轨，按下 Secret Match，你的声音就会靠近参考。Amount 决定调整的程度，Match % 显示你有多接近。你还可以额外添加自己的频段。"
+        "de": "Es bringt deinen Klang näher an eine Referenz, die du wählst. Referenz wählen, Track abspielen und Secret Match drücken: Dein Klang rückt näher an die Referenz. Die Stärke bestimmt, wie weit es geht. Eigene Bänder kannst du zusätzlich setzen.",
+        "en": "It moves your sound towards a reference you choose. Pick a reference, play your track and press Secret Match: your sound moves towards it. Amount sets how far it goes. You can add your own bands on top.",
+        "es": "Acerca tu sonido a una referencia que tú eliges. Elige una referencia, reproduce tu pista y pulsa Secret Match: tu sonido se acerca a ella. Amount define hasta dónde llega. Además puedes añadir tus propias bandas.",
+        "fr": "Il rapproche ton son d’une référence que tu choisis. Choisis une référence, lance ton morceau et appuie sur Secret Match : ton son s’en rapproche. Amount règle jusqu’où aller. Tu peux ajouter tes propres bandes en plus.",
+        "ja": "選んだリファレンスに音を近づけます。リファレンスを選び、トラックを再生して Secret Match を押すと、音がリファレンスに近づきます。Amount で効きの強さを決めます。自分のバンドを追加することもできます。",
+        "pt-BR": "Ele aproxima seu som de uma referência que você escolhe. Escolha uma referência, toque sua faixa e aperte Secret Match: seu som se aproxima dela. Amount define até onde vai. Você também pode adicionar suas próprias bandas.",
+        "zh-CN": "它让你的声音靠近你选择的参考。选择参考，播放你的音轨，按下 Secret Match，你的声音就会靠近参考。Amount 决定调整的程度。你还可以额外添加自己的频段。"
       },
       "terms": {
         "de": [
@@ -4990,13 +4990,13 @@
         "zh-CN": "为什么比较前要先对齐响度？"
       },
       "answer": {
-        "de": "Lauter klingt fast immer besser, darum täuscht ein Pegelsprung dein Ohr. Bring Referenz und Track vor dem Vergleich auf eine ähnliche Abhörlautstärke. Schalte Auto-Gain ein, damit auch das An- und Ausschalten des EQ fair bleibt. Dann stellst du die Stärke nach Gehör ein und hörst auf, sobald dein Track richtig klingt, nicht erst, wenn Match % am höchsten ist.",
-        "en": "Louder almost always sounds better, so a level jump can fool your ears. Before you compare, set your reference and your track to a similar listening level. Switch on Auto-Gain, so turning the EQ on and off stays fair. Then set Amount by ear and stop as soon as your track sounds right, not when Match % is highest.",
-        "es": "Lo más fuerte casi siempre suena mejor, así que un salto de nivel engaña al oído. Antes de comparar, pon la referencia y tu pista a un volumen de escucha parecido. Activa Auto-Gain para que encender y apagar el EQ siga siendo justo. Luego ajusta Cantidad de oído y para en cuanto tu pista suene bien, no cuando Match % esté más alto.",
-        "fr": "Plus fort sonne presque toujours mieux, donc un saut de niveau trompe l’oreille. Avant de comparer, mets ta référence et ton morceau à un volume d’écoute semblable. Active Auto-Gain pour qu’allumer et couper l’EQ reste équitable. Règle ensuite Quantité à l’oreille et arrête-toi dès que ton morceau sonne juste, pas quand Match % est au plus haut.",
-        "ja": "大きい音はほぼ必ず良く聴こえるので、音量差に耳がだまされます。比べる前に、リファレンスと自分のトラックを同じくらいの聴感音量にそろえましょう。Auto-Gain をオンにすれば、EQ のオン・オフも公平に比べられます。適用量は耳で決め、Match % が最大になったときではなく、トラックが良く聴こえた時点で止めます。",
-        "pt-BR": "Mais alto quase sempre soa melhor, então um salto de nível engana o ouvido. Antes de comparar, deixe a referência e sua faixa num volume de escuta parecido. Ligue o Auto-Gain para que ligar e desligar o EQ continue justo. Depois ajuste a Quantidade de ouvido e pare assim que sua faixa soar certa, não quando o Match % estiver mais alto.",
-        "zh-CN": "更响的声音几乎总是听起来更好，所以音量差会骗过你的耳朵。比较前，先把参考和你的音轨调到相近的监听音量。打开 Auto-Gain，这样开关 EQ 时的对比也保持公平。然后凭耳朵调节应用量，一旦音轨听起来对了就停，而不是等 Match % 最高时才停。"
+        "de": "Lauter klingt fast immer besser, darum täuscht ein Pegelsprung dein Ohr. Bring Referenz und Track vor dem Vergleich auf eine ähnliche Abhörlautstärke. Schalte Auto-Gain ein, damit auch das An- und Ausschalten des EQ fair bleibt. Dann stellst du die Stärke nach Gehör ein und hörst auf, sobald dein Track richtig klingt.",
+        "en": "Louder almost always sounds better, so a level jump can fool your ears. Before you compare, set your reference and your track to a similar listening level. Switch on Auto-Gain, so turning the EQ on and off stays fair. Then set Amount by ear and stop as soon as your track sounds right.",
+        "es": "Lo más fuerte casi siempre suena mejor, así que un salto de nivel engaña al oído. Antes de comparar, pon la referencia y tu pista a un volumen de escucha parecido. Activa Auto-Gain para que encender y apagar el EQ siga siendo justo. Luego ajusta Cantidad de oído y para en cuanto tu pista suene bien.",
+        "fr": "Plus fort sonne presque toujours mieux, donc un saut de niveau trompe l’oreille. Avant de comparer, mets ta référence et ton morceau à un volume d’écoute semblable. Active Auto-Gain pour qu’allumer et couper l’EQ reste équitable. Règle ensuite Quantité à l’oreille et arrête-toi dès que ton morceau sonne juste.",
+        "ja": "大きい音はほぼ必ず良く聴こえるので、音量差に耳がだまされます。比べる前に、リファレンスと自分のトラックを同じくらいの聴感音量にそろえましょう。Auto-Gain をオンにすれば、EQ のオン・オフも公平に比べられます。適用量は耳で決め、トラックが良く聴こえた時点で止めます。",
+        "pt-BR": "Mais alto quase sempre soa melhor, então um salto de nível engana o ouvido. Antes de comparar, deixe a referência e sua faixa num volume de escuta parecido. Ligue o Auto-Gain para que ligar e desligar o EQ continue justo. Depois ajuste a Quantidade de ouvido e pare assim que sua faixa soar certa.",
+        "zh-CN": "更响的声音几乎总是听起来更好，所以音量差会骗过你的耳朵。比较前，先把参考和你的音轨调到相近的监听音量。打开 Auto-Gain，这样开关 EQ 时的对比也保持公平。然后凭耳朵调节应用量，一旦音轨听起来对了就停。"
       },
       "terms": {
         "de": [
