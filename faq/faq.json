@@ -4783,6 +4783,215 @@
       }
     },
     {
+      "id": "sfe4-notice-crash",
+      "product": "SecretFutureEQ4",
+      "sources": [
+        "site/plugins/future-eq-4/index.html"
+      ],
+      "question": {
+        "de": "Mein Musikprogramm stürzt ab, wenn ich Secret Future EQ 4 dort aus- und wieder einschalte. Was tue ich?",
+        "en": "My music software crashes when I turn Secret Future EQ 4 off and on again there. What do I do?",
+        "es": "Mi programa de música se cierra de golpe cuando apago Secret Future EQ 4 en él y lo vuelvo a encender. ¿Qué hago?",
+        "fr": "Mon logiciel de musique plante quand j’y coupe puis rallume Secret Future EQ 4. Que faire ?",
+        "ja": "音楽ソフト側でSecret Future EQ 4をオフにしてから再びオンにすると、ソフトがクラッシュします。どうすればよいですか？",
+        "pt-BR": "Meu programa de música fecha de repente quando desligo e ligo de novo o Secret Future EQ 4 nele. O que faço?",
+        "zh-CN": "在音乐软件中停用 Secret Future EQ 4 再重新启用时，软件会崩溃，怎么办？"
+      },
+      "answer": {
+        "de": "Das kann passieren, wenn dabei Musik läuft. Festgestellt haben wir es bisher am Mac mit der Audio Unit. Halte vorher die Musik an und speichere. Ist der Ton hinter EQ 4 weg, überschreib dein Projekt nicht, auch nicht, wenn er nach erneutem Umschalten wieder da ist. Wir arbeiten daran.",
+        "en": "This can happen while music is playing. So far we have found it on the Mac with the Audio Unit. Stop the music and save first. If the sound after EQ 4 is gone, do not overwrite your project, not even if it returns after you switch EQ 4 off and on again. We are working on it.",
+        "es": "Puede pasar mientras suena la música. Hasta ahora lo hemos comprobado en Mac con la Audio Unit. Antes, detén la música y guarda. Si ya no hay sonido después de EQ 4, no sobrescribas tu proyecto, tampoco si vuelve después de apagar y encender EQ 4 otra vez. Estamos trabajando en ello.",
+        "fr": "Cela peut arriver pendant que la musique joue. Jusqu’ici, nous l’avons constaté sur Mac avec l’Audio Unit. Avant de le faire, arrête la musique et enregistre ton projet. S’il n’y a plus de son après EQ 4, n’écrase pas ton projet, même si le son revient après avoir de nouveau coupé et rallumé EQ 4. Nous y travaillons.",
+        "ja": "音楽の再生中に起こることがあります。これまでに確認しているのは、MacのAudio Unitです。先に再生を止めて、保存してください。EQ 4の後の音が消えているときは、プロジェクトを上書きしないでください。もう一度オフとオンを切り替えて音が戻った場合も同じです。現在、対応を進めています。",
+        "pt-BR": "Isso pode acontecer enquanto a música toca. Até agora, constatamos isso no Mac com a Audio Unit. Antes, pare a música e salve. Se o som depois do EQ 4 tiver sumido, não sobrescreva seu projeto, nem mesmo se ele voltar depois de desligar e ligar o EQ 4 outra vez. Estamos trabalhando nisso.",
+        "zh-CN": "播放音乐时可能会发生这种情况。目前我们是在 Mac 的 Audio Unit 版本上发现这个问题的。操作前请先停止播放并保存。如果 EQ 4 之后的声音已经消失，请不要覆盖你的项目；即使再次停用并启用后声音恢复了，也不要覆盖。我们正在处理。"
+      },
+      "terms": {
+        "de": [
+          "Absturz",
+          "stürzt ab",
+          "abgestürzt"
+        ],
+        "en": [
+          "crash"
+        ],
+        "es": [
+          "se cierra",
+          "se bloquea"
+        ],
+        "fr": [
+          "plantage",
+          "plante"
+        ],
+        "ja": [
+          "クラッシュ",
+          "落ちる"
+        ],
+        "pt-BR": [
+          "trava",
+          "fecha sozinho"
+        ],
+        "zh-CN": [
+          "崩溃",
+          "闪退"
+        ]
+      }
+    },
+    {
+      "id": "sfe4-notice-sound",
+      "product": "SecretFutureEQ4",
+      "sources": [
+        "site/plugins/future-eq-4/index.html"
+      ],
+      "question": {
+        "de": "Der Ton hinter Secret Future EQ 4 ist plötzlich weg. Kann ich Einstellungen verlieren?",
+        "en": "The sound after Secret Future EQ 4 is suddenly gone. Can I lose settings?",
+        "es": "El sonido después de Secret Future EQ 4 ha desaparecido de repente. ¿Puedo perder ajustes?",
+        "fr": "Le son après Secret Future EQ 4 a soudain disparu. Puis-je perdre des réglages ?",
+        "ja": "Secret Future EQ 4の後の音が突然消えました。設定が失われることはありますか？",
+        "pt-BR": "O som depois do Secret Future EQ 4 sumiu de repente. Posso perder ajustes?",
+        "zh-CN": "Secret Future EQ 4 之后的声音突然消失了。我会丢失设置吗？"
+      },
+      "answer": {
+        "de": "Ja. Kommt der Ton nicht zurück, überschreib dein Projekt nicht, auch nicht, wenn er nach einem Stopp wieder da ist. Fotografiere die Einstellungen von EQ 4 ab, speichere das Projekt unter neuem Namen, öffne es neu und stell nur EQ 4 wieder ein. Wir arbeiten daran.",
+        "en": "Yes. If the sound does not come back, do not overwrite your project, not even if the sound returns after a stop. Take a photo of the EQ 4 settings, save the project under a new name, open it again and set up only EQ 4 once more. We are working on it.",
+        "es": "Sí. Si el sonido no vuelve, no sobrescribas tu proyecto, tampoco si el sonido vuelve tras detener la música. Haz una foto de los ajustes de EQ 4, guarda el proyecto con otro nombre, vuelve a abrirlo y ajusta de nuevo solo EQ 4. Estamos trabajando en ello.",
+        "fr": "Oui. Si le son ne revient pas, n’écrase pas ton projet, même si le son revient après un arrêt. Prends en photo les réglages d’EQ 4, enregistre le projet sous un nouveau nom, rouvre-le et règle à nouveau seulement EQ 4. Nous y travaillons.",
+        "ja": "はい。音が戻らないときは、プロジェクトを上書き保存しないでください。再生を止めて音が戻った場合も同じです。EQ 4の設定を写真に撮り、プロジェクトを別の名前で保存して開き直し、EQ 4だけを設定し直してください。現在、対応を進めています。",
+        "pt-BR": "Sim. Se o som não voltar, não sobrescreva seu projeto, nem mesmo se o som voltar depois de parar a música. Tire uma foto dos ajustes do EQ 4, salve o projeto com outro nome, abra de novo e refaça só os ajustes do EQ 4. Estamos trabalhando nisso.",
+        "zh-CN": "会。如果声音不再恢复，请不要覆盖原项目；即使停止播放后声音恢复了，也不要覆盖。请拍下 EQ 4 的设置，将项目另存为新名称，重新打开，然后只需重新设置 EQ 4。我们正在处理。"
+      },
+      "terms": {
+        "de": [
+          "Ton weg",
+          "kein Ton",
+          "Einstellungen weg"
+        ],
+        "en": [
+          "no sound",
+          "settings lost",
+          "settings gone"
+        ],
+        "es": [
+          "sin sonido",
+          "ajustes perdidos"
+        ],
+        "fr": [
+          "plus de son",
+          "réglages perdus"
+        ],
+        "ja": [
+          "音が出ない",
+          "設定が消えた"
+        ],
+        "pt-BR": [
+          "sem som",
+          "ajustes perdidos"
+        ],
+        "zh-CN": [
+          "没有声音",
+          "设置丢失"
+        ]
+      }
+    },
+    {
+      "id": "sfe4-notice-saved",
+      "product": "SecretFutureEQ4",
+      "sources": [
+        "site/plugins/future-eq-4/index.html"
+      ],
+      "question": {
+        "de": "Speichert mein Musikprogramm alle Einstellungen von Secret Future EQ 4?",
+        "en": "Does my music software save all settings of Secret Future EQ 4?",
+        "es": "¿Guarda mi programa de música todos los ajustes de Secret Future EQ 4?",
+        "fr": "Mon logiciel de musique enregistre-t-il tous les réglages de Secret Future EQ 4 ?",
+        "ja": "音楽ソフトはSecret Future EQ 4の設定をすべて保存しますか？",
+        "pt-BR": "Meu programa de música salva todos os ajustes do Secret Future EQ 4?",
+        "zh-CN": "我的音乐软件会保存 Secret Future EQ 4 的所有设置吗？"
+      },
+      "answer": {
+        "de": "Das kann vom Musikprogramm abhängen. Mach einmal diesen Test: Speichere ein Testprojekt mit allem, was du sonst in EQ 4 benutzt, öffne es neu und sieh nach, ob deine Einstellungen noch da sind. Falls nicht, schreib uns bitte.",
+        "en": "That can depend on your music software. Do this test once: save a test project with everything you normally use in EQ 4, open it again and check whether your settings are still there. If they are not, please write to us.",
+        "es": "Puede depender del programa de música. Haz esta prueba una vez: guarda un proyecto de prueba con todo lo que sueles usar en EQ 4, vuelve a abrirlo y comprueba si tus ajustes siguen ahí. Si no es así, escríbenos, por favor.",
+        "fr": "Cela peut dépendre du logiciel de musique. Fais ce test une fois : enregistre un projet de test avec tout ce que tu utilises d’habitude dans EQ 4, rouvre-le et vérifie si tes réglages sont toujours là. Si ce n’est pas le cas, écris-nous, s’il te plaît.",
+        "ja": "音楽ソフトによって異なることがあります。一度、次の確認をしてください。普段EQ 4で使っている機能をすべて使ったテスト用プロジェクトを保存して開き直し、設定が残っているか確認してください。残っていない場合は、ご連絡ください。",
+        "pt-BR": "Isso pode depender do programa de música. Faça este teste uma vez: salve um projeto de teste com tudo o que você costuma usar no EQ 4, abra de novo e veja se seus ajustes ainda estão lá. Se não estiverem, escreva para nós, por favor.",
+        "zh-CN": "这可能取决于音乐软件。请做一次这个测试：保存一个测试项目，其中包含你平时在 EQ 4 中使用的所有功能，然后重新打开，看看你的设置是否还在。如果不在，请写信告诉我们。"
+      },
+      "terms": {
+        "de": [
+          "Einstellungen weg"
+        ],
+        "en": [
+          "settings lost",
+          "settings gone"
+        ],
+        "es": [
+          "ajustes perdidos"
+        ],
+        "fr": [
+          "réglages perdus"
+        ],
+        "ja": [
+          "設定が消えた"
+        ],
+        "pt-BR": [
+          "ajustes perdidos"
+        ],
+        "zh-CN": [
+          "设置丢失"
+        ]
+      }
+    },
+    {
+      "id": "sfe4-notice-values",
+      "product": "SecretFutureEQ4",
+      "sources": [
+        "site/plugins/future-eq-4/index.html"
+      ],
+      "question": {
+        "de": "Warum springt in Secret Future EQ 4 ein Regler zurück, und warum nimmt Rückgängig zwei Züge auf einmal weg?",
+        "en": "Why does a control jump back in Secret Future EQ 4, and why does Undo take back two moves at once?",
+        "es": "¿Por qué un control vuelve atrás en Secret Future EQ 4 y por qué Deshacer anula dos movimientos a la vez?",
+        "fr": "Pourquoi un réglage revient-il en arrière dans Secret Future EQ 4, et pourquoi Annuler défait-il deux mouvements d’un coup ?",
+        "ja": "Secret Future EQ 4でコントロールの値が戻ったり、「取り消し」で2回分の操作がまとめて戻ったりするのはなぜですか？",
+        "pt-BR": "Por que um controle volta sozinho ao valor padrão no Secret Future EQ 4 e por que Desfazer reverte dois movimentos de uma vez?",
+        "zh-CN": "为什么 Secret Future EQ 4 的控件会跳回去，为什么“撤销”会一次撤回两次操作？"
+      },
+      "answer": {
+        "de": "Ziehst du einen Regler und klickst sofort noch einmal darauf, während das Fenster hakt, kann er auf seinen Grundwert zurückspringen; stell ihn dann neu ein. Ziehst du denselben Regler zweimal, kann ein Rückgängig beide Züge auf einmal zurücknehmen. Wir arbeiten daran.",
+        "en": "If you drag a control and click it again right away while the window stutters, it can jump back to its default value; if it does, set it again. If you drag the same control twice, one Undo can take back both moves at once. We are working on it.",
+        "es": "Si arrastras un control y haces clic en él otra vez enseguida mientras la ventana va a tirones, puede volver a su valor predeterminado; en ese caso, ajústalo de nuevo. Si arrastras el mismo control dos veces, un solo Deshacer puede anular los dos movimientos a la vez. Estamos trabajando en ello.",
+        "fr": "Si tu fais glisser un réglage et cliques aussitôt à nouveau dessus alors que la fenêtre saccade, il peut revenir à sa valeur par défaut ; dans ce cas, règle-le à nouveau. Si tu fais glisser deux fois le même réglage, un seul Annuler peut défaire les deux mouvements d’un coup. Nous y travaillons.",
+        "ja": "画面の動きが引っかかっているときに、コントロールをドラッグしてすぐにもう一度クリックすると、初期値に戻ることがあります。その場合は設定し直してください。同じコントロールを2回ドラッグすると、「取り消し」1回で両方の操作がまとめて戻ることがあります。現在、対応を進めています。",
+        "pt-BR": "Se você arrastar um controle e clicar nele de novo logo em seguida enquanto a janela engasga, ele pode voltar ao valor padrão; nesse caso, ajuste de novo. Se você arrastar o mesmo controle duas vezes, um único Desfazer pode reverter os dois movimentos de uma vez. Estamos trabalhando nisso.",
+        "zh-CN": "窗口卡顿时，如果拖动控件后立即再次点击它，它可能会跳回默认值；这时请重新设置。如果连续两次拖动同一个控件，按一次“撤销”可能会把两次操作一起撤回。我们正在处理。"
+      },
+      "terms": {
+        "de": [
+          "springt zurück"
+        ],
+        "en": [
+          "jumps back"
+        ],
+        "es": [
+          "vuelve atrás"
+        ],
+        "fr": [
+          "revient en arrière"
+        ],
+        "ja": [
+          "値が戻る"
+        ],
+        "pt-BR": [
+          "volta atrás"
+        ],
+        "zh-CN": [
+          "跳回"
+        ]
+      }
+    },
+    {
       "id": "sfe4-tip-1",
       "product": "SecretFutureEQ4",
       "sources": [
