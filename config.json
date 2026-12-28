@@ -13,7 +13,7 @@
       "launch_price_id": "pri_01m876xbp6a2n4wtfzsn1em4h3",
       "discount_id": "",
       "license_product": "SFE2",
-      "launch_active": true,
+      "launch_active": false,
       "expires_at": "2026-12-27T23:59:59+01:00",
       "campaigns": [],
       "platforms": [
