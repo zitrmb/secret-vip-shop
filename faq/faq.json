@@ -5199,13 +5199,13 @@
         "zh-CN": "为什么比较前要先对齐响度？"
       },
       "answer": {
-        "de": "Lauter klingt fast immer besser, darum täuscht ein Pegelsprung dein Ohr. Bring Referenz und Track vor dem Vergleich auf eine ähnliche Abhörlautstärke. Schalte Auto-Gain ein, damit auch das An- und Ausschalten des EQ fair bleibt. Dann stellst du die Stärke nach Gehör ein und hörst auf, sobald dein Track richtig klingt.",
-        "en": "Louder almost always sounds better, so a level jump can fool your ears. Before you compare, set your reference and your track to a similar listening level. Switch on Auto-Gain, so turning the EQ on and off stays fair. Then set Amount by ear and stop as soon as your track sounds right.",
-        "es": "Lo más fuerte casi siempre suena mejor, así que un salto de nivel engaña al oído. Antes de comparar, pon la referencia y tu pista a un volumen de escucha parecido. Activa Auto-Gain para que encender y apagar el EQ siga siendo justo. Luego ajusta Cantidad de oído y para en cuanto tu pista suene bien.",
-        "fr": "Plus fort sonne presque toujours mieux, donc un saut de niveau trompe l’oreille. Avant de comparer, mets ta référence et ton morceau à un volume d’écoute semblable. Active Auto-Gain pour qu’allumer et couper l’EQ reste équitable. Règle ensuite Quantité à l’oreille et arrête-toi dès que ton morceau sonne juste.",
-        "ja": "大きい音はほぼ必ず良く聴こえるので、音量差に耳がだまされます。比べる前に、リファレンスと自分のトラックを同じくらいの聴感音量にそろえましょう。Auto-Gain をオンにすれば、EQ のオン・オフも公平に比べられます。適用量は耳で決め、トラックが良く聴こえた時点で止めます。",
-        "pt-BR": "Mais alto quase sempre soa melhor, então um salto de nível engana o ouvido. Antes de comparar, deixe a referência e sua faixa num volume de escuta parecido. Ligue o Auto-Gain para que ligar e desligar o EQ continue justo. Depois ajuste a Quantidade de ouvido e pare assim que sua faixa soar certa.",
-        "zh-CN": "更响的声音几乎总是听起来更好，所以音量差会骗过你的耳朵。比较前，先把参考和你的音轨调到相近的监听音量。打开 Auto-Gain，这样开关 EQ 时的对比也保持公平。然后凭耳朵调节应用量，一旦音轨听起来对了就停。"
+        "de": "Lauter klingt fast immer besser, darum täuscht ein Pegelsprung dein Ohr. Bring Referenz und Track vor dem Vergleich auf eine ähnliche Abhörlautstärke. Dann stellst du die Stärke nach Gehör ein und hörst auf, sobald dein Track richtig klingt.",
+        "en": "Louder almost always sounds better, so a level jump can fool your ears. Before you compare, set your reference and your track to a similar listening level. Then set Amount by ear and stop as soon as your track sounds right.",
+        "es": "Lo más fuerte casi siempre suena mejor, así que un salto de nivel engaña al oído. Antes de comparar, pon la referencia y tu pista a un volumen de escucha parecido. Luego ajusta Cantidad de oído y para en cuanto tu pista suene bien.",
+        "fr": "Plus fort sonne presque toujours mieux, donc un saut de niveau trompe l’oreille. Avant de comparer, mets ta référence et ton morceau à un volume d’écoute semblable. Règle ensuite Quantité à l’oreille et arrête-toi dès que ton morceau sonne juste.",
+        "ja": "大きい音はほぼ必ず良く聴こえるので、音量差に耳がだまされます。比べる前に、リファレンスと自分のトラックを同じくらいの聴感音量にそろえましょう。適用量は耳で決め、トラックが良く聴こえた時点で止めます。",
+        "pt-BR": "Mais alto quase sempre soa melhor, então um salto de nível engana o ouvido. Antes de comparar, deixe a referência e sua faixa num volume de escuta parecido. Depois ajuste a Quantidade de ouvido e pare assim que sua faixa soar certa.",
+        "zh-CN": "更响的声音几乎总是听起来更好，所以音量差会骗过你的耳朵。比较前，先把参考和你的音轨调到相近的监听音量。然后凭耳朵调节应用量，一旦音轨听起来对了就停。"
       },
       "terms": {
         "de": [
