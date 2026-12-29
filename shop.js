@@ -55,13 +55,13 @@
   var T = LANG === 'de' ? {
     check: 'Kauf prüfen', checking: 'Wir prüfen deine Zahlung…', closed: 'Kauf geschlossen – nichts wurde berechnet.',
     unclear: 'Kauf geschlossen. Falls eine Zahlung durchging, kommt dein Schlüssel per E-Mail.', buy: 'Jetzt kaufen',
-    code: 'Hast du einen Code?', codeLabel: 'Rabattcode', mail: 'Bitte gib die E-Mail-Adresse deines Kaufs ein.', sending: 'Wird gesendet…',
+    code: 'Hast du einen Code?', codeLabel: 'Rabattcode', codeHint: 'Codes gelten auf den Normalpreis von {regular}. Ohne Code zahlst du gerade {now}.', mail: 'Bitte gib die E-Mail-Adresse deines Kaufs ein.', sending: 'Wird gesendet…',
     sent: 'Erledigt. Falls mit dieser Adresse ein Plugin gekauft wurde, ist der Schlüssel unterwegs. Schau auch im Spam-Ordner nach.',
     failed: 'Das hat nicht geklappt. Bitte schreib an support@secret-audio.com – wir helfen sofort.'
   } : {
     check: 'Check purchase', checking: 'Checking your payment…', closed: 'Checkout closed – nothing was charged.',
     unclear: 'Checkout closed. If a payment went through, your key arrives by email.', buy: 'Buy now',
-    code: 'Have a code?', codeLabel: 'Discount code', mail: 'Please enter the email address you used for the purchase.', sending: 'Sending...',
+    code: 'Have a code?', codeLabel: 'Discount code', codeHint: 'Codes apply to the regular price of {regular}. Without a code you pay {now} right now.', mail: 'Please enter the email address you used for the purchase.', sending: 'Sending...',
     sent: 'Done. If this address bought a plugin, the key is on its way. Check your spam folder too.',
     failed: 'That did not work. Please write to support@secret-audio.com - we help right away.'
   };
@@ -132,7 +132,7 @@
     }) || null;
   }
   json(root + 'config.json').then(function (cfg) {
-    var history = { entries: [] };
+    var history = { entries: [] }, codeHints = [];
     // Country is explicit shop configuration, never inferred from the page language.
     // Other markets retain the plain price until their own price surface is configured.
     function renderPrices() {
@@ -194,6 +194,7 @@
         var p = (cfg.products || {})[el.getAttribute('data-price-label')];
         if (p) { var active = activeOffer(p); el.textContent = money(active ? active.amount : regularAmount(p), currencyFor(p, cfg)); }
       });
+      codeHints.forEach(function (render) { render(); });
     }
     renderPrices();
     json(root + 'price-history.json').then(function (data) { history = data; renderPrices(); }, function () {});
@@ -306,7 +307,7 @@
         + '.buy-code input::placeholder{color:var(--faint);letter-spacing:0;text-transform:none}.buy-code input:focus{border-color:var(--accent)}';
       document.head.appendChild(st);
     }
-    all('[data-buy]').forEach(function (b) {
+    all('[data-buy]').forEach(function (b, index) {
       var p = (cfg.products || {})[b.getAttribute('data-buy')];
       if (!p || !p.price_id) return;
       // Verkauf erst nach "Go Release" offen; ?kauftest=1 fuer den eigenen Test-Kauf
@@ -321,11 +322,23 @@
         + '<input type="text" hidden maxlength="32" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="' + T.codeLabel + '" placeholder="' + T.codeLabel + '">';
       var toggle = $('button', codeRow), input = $('input', codeRow), status = document.createElement('p');
       status.className = 'buy-note'; status.setAttribute('role', 'status');
-      function showCode() { toggle.hidden = true; toggle.setAttribute('aria-expanded', 'true'); input.hidden = false; }
+      // A code is taken from the regular price and replaces the running offer (see the click below). The open code
+      // field says so, only while a launch price or campaign really runs; both amounts come from config.json.
+      var hint = document.createElement('p');
+      hint.className = 'buy-note'; hint.id = 'buy-code-hint-' + index; hint.hidden = true;
+      function renderHint() {
+        var offer = activeOffer(p), currency = currencyFor(p, cfg);
+        hint.hidden = input.hidden || !offer;
+        var text = hint.hidden ? '' : T.codeHint.replace('{regular}', money(regularAmount(p), currency)).replace('{now}', money(offer.amount, currency));
+        if (hint.textContent !== text) hint.textContent = text;
+        if (text) input.setAttribute('aria-describedby', hint.id); else input.removeAttribute('aria-describedby');
+      }
+      codeHints.push(renderHint);
+      function showCode() { toggle.hidden = true; toggle.setAttribute('aria-expanded', 'true'); input.hidden = false; renderHint(); }
       toggle.onclick = function () { showCode(); input.focus(); };
       input.onkeydown = function (ev) { if (ev.key === 'Enter') { ev.preventDefault(); b.click(); } };
       if (discountCode) { input.value = discountCode; showCode(); }
-      box.insertBefore(status, b.nextSibling); box.appendChild(codeRow);
+      box.insertBefore(status, b.nextSibling); box.appendChild(codeRow); box.appendChild(hint);
       b.onclick = function () {
         purchaseAccess = accessToken();
         completedUrl = ''; navigating = false; paymentTried = false; closeRun++;

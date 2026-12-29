@@ -12,6 +12,13 @@
 <link rel="icon" href="../favicon.ico?v=f4fa60225140" sizes="32x32"><link rel="icon" href="../favicon.svg?v=8b91bc7e2c8b" type="image/svg+xml"><link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png?v=abaf1bc601fd">
 <script>try{var t=localStorage.getItem('svp-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}</script>
 <link rel="stylesheet" href="../style.css?v=a45eba305cb3">
+<style>
+/* Second step in narrow windows: the light/dark switch waits in the footer instead of lying over the buttons. */
+@media(max-width:1023.98px){
+  body:has(.withdraw-review:not([hidden]))::after{display:none}
+  body:has(.withdraw-review:not([hidden])) .theme-switch{position:static;margin-top:24px}
+}
+</style>
 <link rel="canonical" href="https://secret-audio.com/withdraw/">
 <link rel="alternate" hreflang="en" href="https://secret-audio.com/withdraw/">
 <link rel="alternate" hreflang="de" href="https://secret-audio.com/de/withdraw/">
@@ -40,7 +47,7 @@
       <div><dt>Date and time</dt><dd data-w="time"></dd></div>
     </dl>
     <div data-withdraw-pending>
-    <p class="small">Your withdrawal is sent when you press &ldquo;Confirm withdrawal&rdquo;. Once it has reached us, you see the date and time of receipt here. If we find a matching purchase, we also email you the confirmation. No email? Write to <a href="mailto:support@secret-audio.com">support@secret-audio.com</a>. Nothing is sent before you press the button.</p>
+    <p class="small">Your withdrawal is sent when you press &ldquo;Confirm withdrawal&rdquo;. Once it has reached us, you see the date and time of receipt here. If we find a matching purchase, we also email you the confirmation. If we don't find one, we won't send an email: in that case, keep the page showing the date and time, and to be safe also withdraw directly with <a href="https://paddle.net" rel="noopener">Paddle</a>, the seller. No email? Write to <a href="mailto:support@secret-audio.com">support@secret-audio.com</a>. Nothing is sent before you press the button.</p>
     <p class="note withdraw-error" role="alert" data-withdraw-error></p>
     <div class="withdraw-actions"><button class="btn" type="button" data-withdraw-submit>Confirm withdrawal</button><button class="btn ghost" type="button" data-withdraw-back>Back</button></div>
     </div>
@@ -60,7 +67,7 @@
   <p class="small">Purchases are handled by Paddle. If you prefer, you can also withdraw in the Paddle customer portal: use the link in your order confirmation or go to <a href="https://paddle.net" rel="noopener">paddle.net</a>.</p>
   <p class="small">Your rights and the deadlines are explained on the <a href="../refund/">Refunds</a> page.</p>
   <p class="small">How we handle your details: <a href="../privacy/">Privacy</a>, section &ldquo;Support by email&rdquo;.</p>
-  <script type="application/json" id="withdraw-config">{"subject": "Withdrawal from contract", "body_intro": "I hereby withdraw from my contract for the purchase of a Secret Audio product.", "b_name": "Name", "b_order": "Order number or licence key", "b_email": "Email for the confirmation", "b_time": "Sent on", "err_required": "Please fill in all fields.", "err_email": "Please enter a valid email address.", "copied": "Copied.", "to": "support@secret-audio.com", "endpoint": "https://license.secret.vip/v1/withdrawal", "locale": "en", "sending": "Sending…", "done_when": "Received on {when}.", "done_mail": "We sent a confirmation of receipt to {email}.", "done_nomail": "Your withdrawal has reached us. If the order number or address belongs to a purchase, the confirmation also arrives by email. Please keep this page or a screenshot as proof.", "err_send": "Sending did not work, so your withdrawal has not reached us yet. Please use the email option below.", "err_rate": "Too many attempts. Please wait a few minutes or use the email option below."}</script>
+  <script type="application/json" id="withdraw-config">{"subject": "Withdrawal from contract", "body_intro": "I hereby withdraw from my contract for the purchase of a Secret Audio product.", "b_name": "Name", "b_order": "Order number or licence key", "b_email": "Email for the confirmation", "b_time": "Sent on", "err_required": "Please fill in all fields.", "err_email": "Please enter a valid email address.", "copied": "Copied.", "to": "support@secret-audio.com", "endpoint": "https://license.secret.vip/v1/withdrawal", "locale": "en", "sending": "Sending…", "done_when": "Received on {when}.", "done_mail": "We sent a confirmation of receipt to {email}.", "done_nomail": "Your withdrawal has reached us. If the order number or address belongs to a purchase, the confirmation also arrives by email. Please keep this page or a screenshot as proof. If no email arrives, to be safe also withdraw directly with Paddle, the seller (paddle.net), or write to support@secret-audio.com.", "err_send": "Sending did not work, so your withdrawal has not reached us yet. Please use the email option below.", "err_rate": "Too many attempts. Please wait a few minutes or use the email option below."}</script>
 </div>
 <footer>
   <div class="foot-cols"><div class="foot-col"><p class="foot-title">Support</p><p>More questions?</p><p><a href="mailto:support@secret-audio.com">Write to us</a></p></div><div class="foot-col"><p class="foot-title">Legal</p><div class="links"><a href="../imprint/">Imprint</a><a href="../privacy/">Privacy</a><a href="../eula/">License (EULA)</a><a href="../refund/">Refunds</a><a href="../third-party/">Third-party notices</a><a href="https://www.paddle.com/legal/checkout-buyer-terms">Terms of sale (Paddle)</a><a href="../withdraw/">Cancel contract</a></div></div></div>
@@ -69,7 +76,7 @@
 </footer>
 </div>
 <script src="../withdraw.js?v=df79d6660c1f" defer></script>
-<script src="../shop.js?v=03871d9e0638"></script>
+<script src="../shop.js?v=44fd440f8a9d"></script>
 <script src="../cinema.js?v=232db6d1a7e7" defer></script>
 </body>
 </html>

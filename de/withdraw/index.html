@@ -12,6 +12,13 @@
 <link rel="icon" href="../../favicon.ico?v=f4fa60225140" sizes="32x32"><link rel="icon" href="../../favicon.svg?v=8b91bc7e2c8b" type="image/svg+xml"><link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png?v=abaf1bc601fd">
 <script>try{var t=localStorage.getItem('svp-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}</script>
 <link rel="stylesheet" href="../../style.css?v=a45eba305cb3">
+<style>
+/* Second step in narrow windows: the light/dark switch waits in the footer instead of lying over the buttons. */
+@media(max-width:1023.98px){
+  body:has(.withdraw-review:not([hidden]))::after{display:none}
+  body:has(.withdraw-review:not([hidden])) .theme-switch{position:static;margin-top:24px}
+}
+</style>
 <link rel="canonical" href="https://secret-audio.com/de/withdraw/">
 <link rel="alternate" hreflang="en" href="https://secret-audio.com/withdraw/">
 <link rel="alternate" hreflang="de" href="https://secret-audio.com/de/withdraw/">
@@ -40,7 +47,7 @@
       <div><dt>Datum und Uhrzeit</dt><dd data-w="time"></dd></div>
     </dl>
     <div data-withdraw-pending>
-    <p class="small">Dein Widerruf ist abgegeben, sobald du auf &bdquo;Widerruf bestätigen&ldquo; drückst. Ist er angekommen, siehst du hier Datum und Uhrzeit des Eingangs. Finden wir dazu einen Kauf, bekommst du die Bestätigung auch per E-Mail. Kommt keine E-Mail, schreib an <a href="mailto:support@secret-audio.com">support@secret-audio.com</a>. Vor dem Klick wird nichts gesendet.</p>
+    <p class="small">Dein Widerruf ist abgegeben, sobald du auf &bdquo;Widerruf bestätigen&ldquo; drückst. Ist er angekommen, siehst du hier Datum und Uhrzeit des Eingangs. Finden wir dazu einen Kauf, bekommst du die Bestätigung auch per E-Mail. Finden wir keinen, schicken wir keine E-Mail: Heb dann die Anzeige mit Datum und Uhrzeit auf und widerrufe zur Sicherheit auch direkt bei <a href="https://paddle.net" rel="noopener">Paddle</a>, dem Verkäufer. Kommt keine E-Mail, schreib an <a href="mailto:support@secret-audio.com">support@secret-audio.com</a>. Vor dem Klick wird nichts gesendet.</p>
     <p class="note withdraw-error" role="alert" data-withdraw-error></p>
     <div class="withdraw-actions"><button class="btn" type="button" data-withdraw-submit>Widerruf bestätigen</button><button class="btn ghost" type="button" data-withdraw-back>Zurück</button></div>
     </div>
@@ -60,7 +67,7 @@
   <p class="small">Käufe laufen über Paddle. Wenn du magst, kannst du auch im Paddle-Kundenportal widerrufen: Nutze den Link in deiner Bestellbestätigung oder gehe auf <a href="https://paddle.net" rel="noopener">paddle.net</a>.</p>
   <p class="small">Deine Rechte und die Fristen stehen auf der Seite <a href="../refund/">Widerruf</a>.</p>
   <p class="small">Wie wir mit deinen Angaben umgehen: <a href="../privacy/">Datenschutz</a>, Abschnitt &bdquo;Support per E-Mail&ldquo;.</p>
-  <script type="application/json" id="withdraw-config">{"subject": "Widerruf des Vertrags", "body_intro": "Hiermit widerrufe ich meinen Vertrag über den Kauf eines Produkts von Secret Audio.", "b_name": "Name", "b_order": "Bestellnummer oder Lizenzschlüssel", "b_email": "E-Mail für die Bestätigung", "b_time": "Gesendet am", "err_required": "Bitte fülle alle Felder aus.", "err_email": "Bitte gib eine gültige E-Mail-Adresse ein.", "copied": "Kopiert.", "to": "support@secret-audio.com", "endpoint": "https://license.secret.vip/v1/withdrawal", "locale": "de", "sending": "Wird gesendet…", "done_when": "Eingegangen am {when}.", "done_mail": "Wir haben eine Eingangsbestätigung an {email} geschickt.", "done_nomail": "Dein Widerruf ist bei uns angekommen. Gehört die Bestellnummer oder Adresse zu einem Kauf, kommt die Bestätigung auch per E-Mail. Bitte heb diese Seite oder ein Bildschirmfoto als Nachweis auf.", "err_send": "Das Senden hat nicht geklappt, dein Widerruf ist also noch nicht bei uns angekommen. Bitte nutze unten die E-Mail-Möglichkeit.", "err_rate": "Zu viele Versuche. Bitte warte ein paar Minuten oder nutze unten die E-Mail-Möglichkeit."}</script>
+  <script type="application/json" id="withdraw-config">{"subject": "Widerruf des Vertrags", "body_intro": "Hiermit widerrufe ich meinen Vertrag über den Kauf eines Produkts von Secret Audio.", "b_name": "Name", "b_order": "Bestellnummer oder Lizenzschlüssel", "b_email": "E-Mail für die Bestätigung", "b_time": "Gesendet am", "err_required": "Bitte fülle alle Felder aus.", "err_email": "Bitte gib eine gültige E-Mail-Adresse ein.", "copied": "Kopiert.", "to": "support@secret-audio.com", "endpoint": "https://license.secret.vip/v1/withdrawal", "locale": "de", "sending": "Wird gesendet…", "done_when": "Eingegangen am {when}.", "done_mail": "Wir haben eine Eingangsbestätigung an {email} geschickt.", "done_nomail": "Dein Widerruf ist bei uns angekommen. Gehört die Bestellnummer oder Adresse zu einem Kauf, kommt die Bestätigung auch per E-Mail. Bitte heb diese Seite oder ein Bildschirmfoto als Nachweis auf. Kommt keine E-Mail, widerrufe zur Sicherheit auch direkt bei Paddle, dem Verkäufer (paddle.net), oder schreib an support@secret-audio.com.", "err_send": "Das Senden hat nicht geklappt, dein Widerruf ist also noch nicht bei uns angekommen. Bitte nutze unten die E-Mail-Möglichkeit.", "err_rate": "Zu viele Versuche. Bitte warte ein paar Minuten oder nutze unten die E-Mail-Möglichkeit."}</script>
 </div>
 <footer>
   <div class="foot-cols"><div class="foot-col"><p class="foot-title">Support</p><p>Noch Fragen?</p><p><a href="mailto:support@secret-audio.com">Schreib uns</a></p></div><div class="foot-col"><p class="foot-title">Rechtliches</p><div class="links"><a href="../../de/imprint/">Impressum</a><a href="../../de/privacy/">Datenschutz</a><a href="../../de/eula/">Lizenzvertrag (EULA)</a><a href="../../de/refund/">Widerruf</a><a href="../../de/third-party/">Drittanbieter-Hinweise</a><a href="https://www.paddle.com/legal/checkout-buyer-terms">Verkaufsbedingungen (Paddle)</a><a href="../../de/withdraw/">Vertrag widerrufen</a></div></div></div>
@@ -69,7 +76,7 @@
 </footer>
 </div>
 <script src="../../withdraw.js?v=df79d6660c1f" defer></script>
-<script src="../../shop.js?v=03871d9e0638"></script>
+<script src="../../shop.js?v=44fd440f8a9d"></script>
 <script src="../../cinema.js?v=232db6d1a7e7" defer></script>
 </body>
 </html>
