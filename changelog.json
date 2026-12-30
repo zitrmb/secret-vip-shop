@@ -20,7 +20,7 @@
     },
     "SecretDynamicsRelease": {
       "name": "Secret Dynamics",
-      "version": "3.0.2",
+      "version": "3.0.3",
       "groups": {
         "Neu": [
           "A new final touch adds loudness and keeps your punch. It is on from the start.",
@@ -30,6 +30,10 @@
           "A cleaner layout with a bigger tempo field."
         ],
         "Behoben": [
+          "A click right as the window opened could change saved settings.",
+          "Clicks now register while the music is playing.",
+          "Secret Dynamics no longer stays silent after an error in another plug-in.",
+          "The text now looks right without internet, too.",
           "On Mac, switches such as Auto now react to the first click.",
           "The output level no longer jumps when a loop starts again."
         ]
@@ -43,6 +47,10 @@
           "Eine aufgeräumtere Oberfläche mit einem größeren Tempo-Feld."
         ],
         "Behoben": [
+          "Ein Klick direkt beim Öffnen des Fensters konnte gespeicherte Einstellungen verändern.",
+          "Klicks kommen jetzt auch an, während die Musik läuft.",
+          "Secret Dynamics bleibt nach einem Fehler eines anderen Plugins nicht mehr stumm.",
+          "Die Schrift sieht jetzt auch ohne Internet richtig aus.",
           "Auf dem Mac reagieren Schalter wie Auto jetzt schon auf den ersten Klick.",
           "Der Ausgangspegel springt nicht mehr, wenn ein Loop neu beginnt."
         ]
