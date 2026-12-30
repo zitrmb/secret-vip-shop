@@ -4227,6 +4227,64 @@
       }
     },
     {
+      "id": "dynamics-windows-smart-app-control",
+      "product": "SecretDynamics3Dev",
+      "sources": [
+        "site/download/secret-dynamics/index.html"
+      ],
+      "question": {
+        "de": "Windows blockiert Secret Dynamics oder meine Musiksoftware findet es nicht. Woran kann das liegen?",
+        "en": "Windows blocks Secret Dynamics or my music software cannot find it. What could cause this?",
+        "fr": "Windows bloque Secret Dynamics ou mon logiciel de musique ne le trouve pas. Quelle peut en être la cause ?",
+        "es": "Windows bloquea Secret Dynamics o mi software de música no lo encuentra. ¿A qué puede deberse?",
+        "ja": "WindowsがSecret Dynamicsをブロックするか、音楽ソフトで見つかりません。原因は何ですか？",
+        "pt-BR": "O Windows bloqueia o Secret Dynamics ou meu software de música não o encontra. O que pode ser?",
+        "zh-CN": "Windows 阻止了 Secret Dynamics，或者我的音乐软件找不到它。可能是什么原因？"
+      },
+      "answer": {
+        "de": "Unter Windows 11 kann die intelligente App-Steuerung (Smart App Control) Programme und Plugins ohne digitale Signatur blockieren. Unser Windows-Installer ist noch nicht digital signiert. So prüfst du es: Öffne „Windows-Sicherheit“, dann „App- und Browsersteuerung“. Steht dort die intelligente App-Steuerung auf „Ein“, kann Windows Secret Dynamics blockieren. Lass den Schutz an und schreib uns an support@secret-audio.com, wir finden eine Lösung.",
+        "en": "On Windows 11, Smart App Control can block programs and plugins without a digital signature. Our Windows installer is not digitally signed yet. How to check: Open “Windows Security”, then “App & browser control” and “Smart App Control settings”. If it is “On”, Windows can block Secret Dynamics. Leave the protection on and write to us at support@secret-audio.com, we will find a solution.",
+        "fr": "Sous Windows 11, le contrôle intelligent des applications (Smart App Control) peut bloquer les programmes et plug-ins sans signature numérique. Notre programme d’installation Windows n’est pas encore signé numériquement. Pour vérifier : ouvrez « Sécurité Windows », puis « Contrôle Applications et navigateur » et « Paramètres Smart App Control ». S’il est sur « Activé », Windows peut bloquer Secret Dynamics. Laissez cette protection activée et écrivez-nous à support@secret-audio.com, nous trouverons une solution.",
+        "es": "En Windows 11, el control inteligente de aplicaciones (Smart App Control) puede bloquear programas y complementos sin firma digital. Nuestro instalador de Windows aún no tiene firma digital. Así lo compruebas: abre «Seguridad de Windows», luego «Control de aplicaciones y navegador» y «Configuración de Control Inteligente de Aplicaciones». Si está en «Activado», Windows puede bloquear Secret Dynamics. Deja la protección activada y escríbenos a support@secret-audio.com, encontraremos una solución.",
+        "ja": "Windows 11では、スマート アプリ コントロール (Smart App Control) がデジタル署名のないプログラムやプラグインをブロックすることがあります。Windows版インストーラーにはまだデジタル署名がありません。確認方法：「Windows セキュリティ」を開き、「アプリとブラウザーの制御」、「スマート アプリ コントロールの設定」の順に進みます。「オン」の場合、WindowsがSecret Dynamicsをブロックすることがあります。この保護は有効のままにして、support@secret-audio.com までご連絡ください。解決方法を一緒に見つけます。",
+        "pt-BR": "No Windows 11, o Controle Inteligente de Aplicativos (Smart App Control) pode bloquear programas e plugins sem assinatura digital. Nosso instalador para Windows ainda não tem assinatura digital. Como verificar: abra “Segurança do Windows”, depois “Controle de aplicativos e navegador” e “Configurações do Controle Inteligente de Aplicativos”. Se estiver em “Ativado”, o Windows pode bloquear o Secret Dynamics. Deixe a proteção ativada e escreva para support@secret-audio.com, vamos encontrar uma solução.",
+        "zh-CN": "在 Windows 11 上，智能应用控制 (Smart App Control) 可能会阻止没有数字签名的程序和插件。我们的 Windows 安装程序尚未进行数字签名。检查方法：打开“Windows 安全中心”，然后依次进入“应用和浏览器控制”和“智能应用控制设置”。如果显示为“开”，Windows 可能会阻止 Secret Dynamics。请保持此保护开启，并写信至 support@secret-audio.com，我们会找到解决办法。"
+      },
+      "terms": {
+        "de": [
+          "Smart App Control",
+          "intelligente App-Steuerung",
+          "Plugin wird nicht gefunden",
+          "Windows blockiert"
+        ],
+        "en": [
+          "Smart App Control",
+          "plugin not found",
+          "Windows blocks plugin"
+        ],
+        "fr": [
+          "Smart App Control",
+          "contrôle intelligent des applications"
+        ],
+        "es": [
+          "Smart App Control",
+          "control inteligente de aplicaciones"
+        ],
+        "ja": [
+          "Smart App Control",
+          "スマート アプリ コントロール"
+        ],
+        "pt-BR": [
+          "Smart App Control",
+          "Controle Inteligente de Aplicativos"
+        ],
+        "zh-CN": [
+          "Smart App Control",
+          "智能应用控制"
+        ]
+      }
+    },
+    {
       "id": "dynamics-requirements",
       "product": "SecretDynamics3Dev",
       "sources": [
