@@ -4067,13 +4067,13 @@
         "zh-CN": "启动 Audio Normaliser 安装程序时，Windows 显示“Windows 已保护你的电脑”。该怎么办？"
       },
       "answer": {
-        "de": "Zeigt Windows „Der Computer wurde durch Windows geschützt“, klicke auf „Weitere Informationen“ und dann auf „Trotzdem ausführen“. Fahre nur mit der Datei fort, die du von der offiziellen Download-Seite für Audio Normaliser geladen hast.",
-        "en": "If Windows shows “Windows protected your PC”, click “More info”, then “Run anyway”. Only continue with the file you downloaded from the official Audio Normaliser download page.",
-        "fr": "Si Windows affiche « Windows a protégé votre ordinateur », cliquez sur « Informations complémentaires », puis sur « Exécuter quand même ». Continuez uniquement avec le fichier téléchargé depuis la page officielle d’Audio Normaliser.",
-        "es": "Si Windows muestra «Windows protegió su PC», haz clic en «Más información» y luego en «Ejecutar de todas formas». Continúa solo con el archivo que descargaste de la página oficial de Audio Normaliser.",
-        "ja": "「WindowsによってPCが保護されました」と表示されたら、「詳細情報」をクリックし、「実行」をクリックしてください。Audio Normaliserの公式ダウンロードページから入手したファイルの場合だけ続行してください。",
-        "pt-BR": "Se o Windows mostrar “O Windows protegeu o computador”, clique em “Mais informações” e depois em “Executar assim mesmo”. Só continue com o arquivo baixado na página oficial do Audio Normaliser.",
-        "zh-CN": "如果 Windows 显示“Windows 已保护你的电脑”，请点击“更多信息”，然后点击“仍要运行”。请仅在文件来自 Audio Normaliser 官方下载页面时继续。"
+        "de": "Windows zeigt diese Meldung, wenn es ein Programm noch nicht kennt. Unser Windows-Installer ist noch nicht digital signiert. Klicke auf „Weitere Informationen“ und dann auf „Trotzdem ausführen“. Mach das nur mit einer Datei, die du direkt von unserer Seite geladen hast. Im Zweifel nicht ausführen, sondern schreib uns an support@secret-audio.com.",
+        "en": "Windows shows this message when it does not know a program yet. Our Windows installer is not digitally signed yet. Click “More info”, then “Run anyway”. Only do this with a file you downloaded directly from our site. If in doubt, do not run it and write to us at support@secret-audio.com.",
+        "fr": "Windows affiche ce message lorsqu’il ne connaît pas encore un programme. Notre programme d’installation Windows n’est pas encore signé numériquement. Cliquez sur « Informations complémentaires », puis sur « Exécuter quand même ». Faites-le uniquement avec un fichier téléchargé directement depuis notre site. En cas de doute, ne l’exécutez pas et écrivez-nous à support@secret-audio.com.",
+        "es": "Windows muestra este mensaje cuando todavía no conoce un programa. Nuestro instalador de Windows aún no tiene firma digital. Haz clic en «Más información» y luego en «Ejecutar de todas formas». Hazlo solo con un archivo que hayas descargado directamente de nuestra página. En caso de duda, no lo ejecutes y escríbenos a support@secret-audio.com.",
+        "ja": "このメッセージは、Windowsがまだ認識していないプログラムに表示されます。Windows版インストーラーにはまだデジタル署名がありません。「詳細情報」をクリックし、次に「実行」をクリックしてください。当サイトから直接ダウンロードしたファイルの場合だけ実行してください。判断に迷うときは実行せず、support@secret-audio.com までご連絡ください。",
+        "pt-BR": "O Windows mostra esta mensagem quando ainda não conhece um programa. Nosso instalador para Windows ainda não tem assinatura digital. Clique em “Mais informações” e depois em “Executar assim mesmo”. Faça isso apenas com um arquivo que você baixou diretamente do nosso site. Na dúvida, não execute e escreva para support@secret-audio.com.",
+        "zh-CN": "当 Windows 还不认识某个程序时，会显示此消息。我们的 Windows 安装程序尚未进行数字签名。请点击“更多信息”，然后点击“仍要运行”。仅对直接从我们网站下载的文件这样操作。如有疑问，请不要运行，并写信至 support@secret-audio.com。"
       },
       "terms": {
         "de": [
@@ -4178,13 +4178,13 @@
         "zh-CN": "启动 Secret Dynamics 安装程序时，Windows 显示“Windows 已保护你的电脑”。该怎么办？"
       },
       "answer": {
-        "en": "The Windows installer does not have a code signature yet, so Windows SmartScreen asks first. Click “More info”, check that the app name starts with SecretDynamicsRelease, then click “Run anyway”. Only do this with the file from your purchase download.",
-        "de": "Der Windows-Installer hat noch keine Code-Signatur, darum fragt Windows SmartScreen zuerst nach. Klicke auf „Weitere Informationen“, prüfe, dass der App-Name mit SecretDynamicsRelease beginnt, und klicke dann auf „Trotzdem ausführen“. Mach das nur mit der Datei aus deinem Kauf-Download.",
-        "fr": "Le programme d’installation Windows n’a pas encore de signature de code, c’est pourquoi Windows SmartScreen demande d’abord une confirmation. Cliquez sur « Informations complémentaires », vérifiez que le nom de l’application commence par SecretDynamicsRelease, puis cliquez sur « Exécuter quand même ». Faites-le uniquement avec le fichier de votre téléchargement d’achat.",
-        "es": "El instalador de Windows todavía no tiene firma de código, por eso Windows SmartScreen pregunta primero. Haz clic en «Más información», comprueba que el nombre de la aplicación empieza por SecretDynamicsRelease y luego haz clic en «Ejecutar de todas formas». Hazlo solo con el archivo de tu descarga de compra.",
-        "ja": "Windows版インストーラーにはまだコード署名がないため、Windows SmartScreenが確認を求めます。「詳細情報」をクリックし、アプリ名がSecretDynamicsReleaseで始まることを確認してから「実行」をクリックしてください。購入時のダウンロードで受け取ったファイルの場合だけ実行してください。",
-        "pt-BR": "O instalador para Windows ainda não tem assinatura de código, por isso o Windows SmartScreen pergunta primeiro. Clique em “Mais informações”, confira se o nome do aplicativo começa com SecretDynamicsRelease e depois clique em “Executar assim mesmo”. Faça isso apenas com o arquivo do download da sua compra.",
-        "zh-CN": "Windows 安装程序目前还没有代码签名，因此 Windows SmartScreen 会先询问。点击“更多信息”，确认应用名称以 SecretDynamicsRelease 开头，然后点击“仍要运行”。仅对购买下载中的文件这样操作。"
+        "en": "Windows shows this message when it does not know a program yet. Our Windows installer is not digitally signed yet. Click “More info”, check that the app name starts with SecretDynamicsRelease, then click “Run anyway”. Only do this with a file you downloaded directly from our site. If in doubt, do not run it and write to us at support@secret-audio.com.",
+        "de": "Windows zeigt diese Meldung, wenn es ein Programm noch nicht kennt. Unser Windows-Installer ist noch nicht digital signiert. Klicke auf „Weitere Informationen“, prüfe, dass der App-Name mit SecretDynamicsRelease beginnt, und klicke dann auf „Trotzdem ausführen“. Mach das nur mit einer Datei, die du direkt von unserer Seite geladen hast. Im Zweifel nicht ausführen, sondern schreib uns an support@secret-audio.com.",
+        "fr": "Windows affiche ce message lorsqu’il ne connaît pas encore un programme. Notre programme d’installation Windows n’est pas encore signé numériquement. Cliquez sur « Informations complémentaires », vérifiez que le nom de l’application commence par SecretDynamicsRelease, puis cliquez sur « Exécuter quand même ». Faites-le uniquement avec un fichier téléchargé directement depuis notre site. En cas de doute, ne l’exécutez pas et écrivez-nous à support@secret-audio.com.",
+        "es": "Windows muestra este mensaje cuando todavía no conoce un programa. Nuestro instalador de Windows aún no tiene firma digital. Haz clic en «Más información», comprueba que el nombre de la aplicación empieza por SecretDynamicsRelease y luego haz clic en «Ejecutar de todas formas». Hazlo solo con un archivo que hayas descargado directamente de nuestra página. En caso de duda, no lo ejecutes y escríbenos a support@secret-audio.com.",
+        "ja": "このメッセージは、Windowsがまだ認識していないプログラムに表示されます。Windows版インストーラーにはまだデジタル署名がありません。「詳細情報」をクリックし、アプリ名がSecretDynamicsReleaseで始まることを確認してから「実行」をクリックしてください。当サイトから直接ダウンロードしたファイルの場合だけ実行してください。判断に迷うときは実行せず、support@secret-audio.com までご連絡ください。",
+        "pt-BR": "O Windows mostra esta mensagem quando ainda não conhece um programa. Nosso instalador para Windows ainda não tem assinatura digital. Clique em “Mais informações”, confira se o nome do aplicativo começa com SecretDynamicsRelease e depois clique em “Executar assim mesmo”. Faça isso apenas com um arquivo que você baixou diretamente do nosso site. Na dúvida, não execute e escreva para support@secret-audio.com.",
+        "zh-CN": "当 Windows 还不认识某个程序时，会显示此消息。我们的 Windows 安装程序尚未进行数字签名。请点击“更多信息”，确认应用名称以 SecretDynamicsRelease 开头，然后点击“仍要运行”。仅对直接从我们网站下载的文件这样操作。如有疑问，请不要运行，并写信至 support@secret-audio.com。"
       },
       "terms": {
         "en": [
@@ -4894,42 +4894,49 @@
         "zh-CN": "启动 Secret Future EQ 4 安装程序时，Windows 显示“Windows 已保护你的电脑”。该怎么办？"
       },
       "answer": {
-        "de": "Diese Meldung zeigt Windows, wenn es ein Programm nicht kennt. Unser Windows-Installer ist noch nicht digital signiert, deshalb kann Windows nicht prüfen, von wem er stammt. Nimm nur die Datei von unserer Download-Seite oder aus dem Download-Link zu deinem Kauf. Schreib uns an support@secret-audio.com, wir helfen dir.",
-        "en": "Windows shows this message when it does not know a program. Our Windows installer is not digitally signed yet, so Windows cannot check who it comes from. Only use the file from our download page or from the download link you got with your purchase. Write to us at support@secret-audio.com, we will help you.",
-        "fr": "Windows affiche ce message lorsqu’il ne connaît pas un programme. Notre programme d’installation Windows n’est pas encore signé numériquement, Windows ne peut donc pas vérifier d’où il vient. Utilisez uniquement le fichier de notre page de téléchargement ou du lien reçu avec votre achat. Écrivez-nous à support@secret-audio.com, nous vous aiderons.",
-        "es": "Windows muestra este mensaje cuando no conoce un programa. Nuestro instalador de Windows aún no tiene firma digital, así que Windows no puede comprobar de quién procede. Usa solo el archivo de nuestra página de descarga o del enlace que recibiste con tu compra. Escríbenos a support@secret-audio.com, te ayudamos.",
-        "ja": "このメッセージは、Windowsが認識していないプログラムに表示されます。Windows版インストーラーにはまだデジタル署名がないため、Windowsは提供元を確認できません。公式ダウンロードページ、または購入時に受け取ったダウンロードリンクのファイルだけを使用してください。support@secret-audio.com までご連絡ください。サポートいたします。",
-        "pt-BR": "O Windows mostra esta mensagem quando não conhece um programa. Nosso instalador para Windows ainda não tem assinatura digital, por isso o Windows não consegue verificar de quem ele vem. Use apenas o arquivo da nossa página de download ou do link recebido na compra. Escreva para support@secret-audio.com, nós ajudamos.",
-        "zh-CN": "当 Windows 不认识某个程序时，会显示此消息。我们的 Windows 安装程序尚未进行数字签名，因此 Windows 无法确认它来自谁。请只使用官方下载页面或购买时收到的下载链接中的文件。请写信至 support@secret-audio.com，我们会帮助你。"
+        "de": "Windows zeigt diese Meldung, wenn es ein Programm noch nicht kennt. Unser Windows-Installer ist noch nicht digital signiert. Klicke auf „Weitere Informationen“ und dann auf „Trotzdem ausführen“. Mach das nur mit einer Datei, die du direkt von unserer Seite geladen hast. Im Zweifel nicht ausführen, sondern schreib uns an support@secret-audio.com.",
+        "en": "Windows shows this message when it does not know a program yet. Our Windows installer is not digitally signed yet. Click “More info”, then “Run anyway”. Only do this with a file you downloaded directly from our site. If in doubt, do not run it and write to us at support@secret-audio.com.",
+        "fr": "Windows affiche ce message lorsqu’il ne connaît pas encore un programme. Notre programme d’installation Windows n’est pas encore signé numériquement. Cliquez sur « Informations complémentaires », puis sur « Exécuter quand même ». Faites-le uniquement avec un fichier téléchargé directement depuis notre site. En cas de doute, ne l’exécutez pas et écrivez-nous à support@secret-audio.com.",
+        "es": "Windows muestra este mensaje cuando todavía no conoce un programa. Nuestro instalador de Windows aún no tiene firma digital. Haz clic en «Más información» y luego en «Ejecutar de todas formas». Hazlo solo con un archivo que hayas descargado directamente de nuestra página. En caso de duda, no lo ejecutes y escríbenos a support@secret-audio.com.",
+        "ja": "このメッセージは、Windowsがまだ認識していないプログラムに表示されます。Windows版インストーラーにはまだデジタル署名がありません。「詳細情報」をクリックし、次に「実行」をクリックしてください。当サイトから直接ダウンロードしたファイルの場合だけ実行してください。判断に迷うときは実行せず、support@secret-audio.com までご連絡ください。",
+        "pt-BR": "O Windows mostra esta mensagem quando ainda não conhece um programa. Nosso instalador para Windows ainda não tem assinatura digital. Clique em “Mais informações” e depois em “Executar assim mesmo”. Faça isso apenas com um arquivo que você baixou diretamente do nosso site. Na dúvida, não execute e escreva para support@secret-audio.com.",
+        "zh-CN": "当 Windows 还不认识某个程序时，会显示此消息。我们的 Windows 安装程序尚未进行数字签名。请点击“更多信息”，然后点击“仍要运行”。仅对直接从我们网站下载的文件这样操作。如有疑问，请不要运行，并写信至 support@secret-audio.com。"
       },
       "terms": {
         "de": [
           "Der Computer wurde durch Windows geschützt",
-          "SmartScreen"
+          "SmartScreen",
+          "Trotzdem ausführen"
         ],
         "en": [
           "Windows protected your PC",
-          "SmartScreen"
+          "SmartScreen",
+          "Run anyway"
         ],
         "fr": [
           "Windows a protégé votre ordinateur",
-          "SmartScreen"
+          "SmartScreen",
+          "Exécuter quand même"
         ],
         "es": [
           "Windows protegió su PC",
-          "SmartScreen"
+          "SmartScreen",
+          "Ejecutar de todas formas"
         ],
         "ja": [
           "WindowsによってPCが保護されました",
-          "SmartScreen"
+          "SmartScreen",
+          "実行"
         ],
         "pt-BR": [
           "O Windows protegeu o computador",
-          "SmartScreen"
+          "SmartScreen",
+          "Executar assim mesmo"
         ],
         "zh-CN": [
           "Windows 已保护你的电脑",
-          "SmartScreen"
+          "SmartScreen",
+          "仍要运行"
         ]
       }
     },
@@ -4949,13 +4956,13 @@
         "zh-CN": "Windows 阻止了 Secret Future EQ 4，或者我的音乐软件找不到它。可能是什么原因？"
       },
       "answer": {
-        "de": "Unter Windows 11 kann die intelligente App-Steuerung (Smart App Control) Programme und Plugins ohne digitale Signatur sperren. Unser Windows-Installer ist noch nicht digital signiert, deshalb kann das auch Secret Future EQ 4 treffen. Lass diesen Schutz an und schreib uns an support@secret-audio.com, wir helfen dir.",
-        "en": "On Windows 11, Smart App Control can block programs and plugins without a digital signature. Our Windows installer is not digitally signed yet, so this can also affect Secret Future EQ 4. Leave this protection on and write to us at support@secret-audio.com, we will help you.",
-        "fr": "Sous Windows 11, le contrôle intelligent des applications (Smart App Control) peut bloquer les programmes et plug-ins sans signature numérique. Notre programme d’installation Windows n’est pas encore signé numériquement, cela peut donc aussi concerner Secret Future EQ 4. Laissez cette protection activée et écrivez-nous à support@secret-audio.com, nous vous aiderons.",
-        "es": "En Windows 11, el control inteligente de aplicaciones (Smart App Control) puede bloquear programas y complementos sin firma digital. Nuestro instalador de Windows aún no tiene firma digital, así que esto también puede afectar a Secret Future EQ 4. Deja esta protección activada y escríbenos a support@secret-audio.com, te ayudamos.",
-        "ja": "Windows 11では、スマート アプリ コントロール (Smart App Control) がデジタル署名のないプログラムやプラグインをブロックすることがあります。Windows版インストーラーにはまだデジタル署名がないため、Secret Future EQ 4もブロックされることがあります。この保護は有効のままにして、support@secret-audio.com までご連絡ください。サポートいたします。",
-        "pt-BR": "No Windows 11, o Controle Inteligente de Aplicativos (Smart App Control) pode bloquear programas e plugins sem assinatura digital. Nosso instalador para Windows ainda não tem assinatura digital, então isso também pode afetar o Secret Future EQ 4. Deixe essa proteção ativada e escreva para support@secret-audio.com, nós ajudamos.",
-        "zh-CN": "在 Windows 11 上，智能应用控制 (Smart App Control) 可能会阻止没有数字签名的程序和插件。我们的 Windows 安装程序尚未进行数字签名，因此 Secret Future EQ 4 也可能受到影响。请保持此保护开启，并写信至 support@secret-audio.com，我们会帮助你。"
+        "de": "Unter Windows 11 kann die intelligente App-Steuerung (Smart App Control) Programme und Plugins ohne digitale Signatur blockieren. Unser Windows-Installer ist noch nicht digital signiert. So prüfst du es: Öffne „Windows-Sicherheit“, dann „App- und Browsersteuerung“. Steht dort die intelligente App-Steuerung auf „Ein“, kann Windows Secret Future EQ 4 blockieren. Lass den Schutz an und teste zuerst kostenlos, 14 Tage ohne Konto. Schon gekauft? Innerhalb von 14 Tagen nach dem Kauf bekommst du den vollen Preis zurück, ohne Angabe von Gründen. Schreib uns an support@secret-audio.com.",
+        "en": "On Windows 11, Smart App Control can block programs and plugins without a digital signature. Our Windows installer is not digitally signed yet. How to check: Open “Windows Security”, then “App & browser control” and “Smart App Control settings”. If it is “On”, Windows can block Secret Future EQ 4. Leave the protection on and try it free first, for 14 days with no account. Already bought it? Get the full price back within 14 days of purchase. No reason needed. Write to us at support@secret-audio.com.",
+        "fr": "Sous Windows 11, le contrôle intelligent des applications (Smart App Control) peut bloquer les programmes et plug-ins sans signature numérique. Notre programme d’installation Windows n’est pas encore signé numériquement. Pour vérifier : ouvrez « Sécurité Windows », puis « Contrôle Applications et navigateur » et « Paramètres Smart App Control ». S’il est sur « Activé », Windows peut bloquer Secret Future EQ 4. Laissez cette protection activée et essayez d’abord gratuitement, 14 jours sans compte. Déjà acheté ? Dans les 14 jours suivant l’achat, vous êtes remboursé intégralement, sans donner de raison. Écrivez-nous à support@secret-audio.com.",
+        "es": "En Windows 11, el control inteligente de aplicaciones (Smart App Control) puede bloquear programas y complementos sin firma digital. Nuestro instalador de Windows aún no tiene firma digital. Así lo compruebas: abre «Seguridad de Windows», luego «Control de aplicaciones y navegador» y «Configuración de Control Inteligente de Aplicaciones». Si está en «Activado», Windows puede bloquear Secret Future EQ 4. Deja la protección activada y prueba primero gratis, 14 días sin cuenta. ¿Ya lo compraste? En los 14 días posteriores a la compra recuperas el precio completo, sin dar motivos. Escríbenos a support@secret-audio.com.",
+        "ja": "Windows 11では、スマート アプリ コントロール (Smart App Control) がデジタル署名のないプログラムやプラグインをブロックすることがあります。Windows版インストーラーにはまだデジタル署名がありません。確認方法：「Windows セキュリティ」を開き、「アプリとブラウザーの制御」、「スマート アプリ コントロールの設定」の順に進みます。「オン」の場合、WindowsがSecret Future EQ 4をブロックすることがあります。この保護は有効のままにして、まず無料でお試しください。14日間、アカウントは不要です。すでに購入した場合は、購入から14日以内なら理由を問わず全額を返金します。support@secret-audio.com までご連絡ください。",
+        "pt-BR": "No Windows 11, o Controle Inteligente de Aplicativos (Smart App Control) pode bloquear programas e plugins sem assinatura digital. Nosso instalador para Windows ainda não tem assinatura digital. Como verificar: abra “Segurança do Windows”, depois “Controle de aplicativos e navegador” e “Configurações do Controle Inteligente de Aplicativos”. Se estiver em “Ativado”, o Windows pode bloquear o Secret Future EQ 4. Deixe a proteção ativada e teste grátis primeiro, 14 dias sem conta. Já comprou? Em até 14 dias após a compra, você recebe o valor total de volta, sem precisar explicar o motivo. Escreva para support@secret-audio.com.",
+        "zh-CN": "在 Windows 11 上，智能应用控制 (Smart App Control) 可能会阻止没有数字签名的程序和插件。我们的 Windows 安装程序尚未进行数字签名。检查方法：打开“Windows 安全中心”，然后依次进入“应用和浏览器控制”和“智能应用控制设置”。如果显示为“开”，Windows 可能会阻止 Secret Future EQ 4。请保持此保护开启，先免费试用 14 天，无需账户。已经购买？购买后 14 天内可全额退款，无需说明理由。请写信至 support@secret-audio.com。"
       },
       "terms": {
         "de": [
