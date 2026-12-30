@@ -56,13 +56,15 @@
     check: 'Kauf prüfen', checking: 'Wir prüfen deine Zahlung…', closed: 'Kauf geschlossen – nichts wurde berechnet.',
     unclear: 'Kauf geschlossen. Falls eine Zahlung durchging, kommt dein Schlüssel per E-Mail.', buy: 'Jetzt kaufen',
     code: 'Hast du einen Code?', codeLabel: 'Rabattcode', codeHint: 'Codes gelten auf den Normalpreis von {regular}. Ohne Code zahlst du gerade {now}.', mail: 'Bitte gib die E-Mail-Adresse deines Kaufs ein.', sending: 'Wird gesendet…',
-    sent: 'Erledigt. Falls mit dieser Adresse ein Plugin gekauft wurde, ist der Schlüssel unterwegs. Schau auch im Spam-Ordner nach.',
+    sent: 'Wenn es zu dieser Adresse einen Kauf gibt, ist die Mail unterwegs. Kommt nichts an, schau im Spam-Ordner, nimm den Schlüssel aus deiner Kauf-Mail oder schreib uns.',
+    busy: 'Gerade sind viele Anfragen da. Bitte versuch es in 10 Minuten noch einmal. Klappt es dann nicht, geht es voraussichtlich spätestens morgen um diese Zeit weiter. Dein Schlüssel steht auch in deiner Kauf-Mail.',
     failed: 'Das hat nicht geklappt. Bitte schreib an support@secret-audio.com – wir helfen sofort.'
   } : {
     check: 'Check purchase', checking: 'Checking your payment…', closed: 'Checkout closed – nothing was charged.',
     unclear: 'Checkout closed. If a payment went through, your key arrives by email.', buy: 'Buy now',
     code: 'Have a code?', codeLabel: 'Discount code', codeHint: 'Codes apply to the regular price of {regular}. Without a code you pay {now} right now.', mail: 'Please enter the email address you used for the purchase.', sending: 'Sending...',
-    sent: 'Done. If this address bought a plugin, the key is on its way. Check your spam folder too.',
+    sent: 'If there is a purchase for this address, the email is on its way. If nothing arrives, check your spam folder, use the key from your purchase email or write to us.',
+    busy: 'There are many requests right now. Please try again in 10 minutes. If that does not work, it should work again by this time tomorrow. Your key is also in your purchase email.',
     failed: 'That did not work. Please write to support@secret-audio.com - we help right away.'
   };
 
@@ -392,8 +394,7 @@
     if (mail.indexOf('@') < 1) { note.textContent = T.mail; return; }
     btn.disabled = true; note.textContent = T.sending;
     fetch(LICENSE + '/v1/key/resend', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ email: mail }) })
-      .then(function (r) { return r.json(); })
-      .then(function () { note.textContent = T.sent; })
+      .then(function (r) { note.textContent = r.ok ? T.sent : r.status === 429 ? T.busy : T.failed; })
       .catch(function () { note.textContent = T.failed; })
       .then(function () { btn.disabled = false; });
   });

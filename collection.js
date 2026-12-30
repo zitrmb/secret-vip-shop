@@ -12,8 +12,8 @@
   }
   var LANG = pageLanguage(), home = LANG === 'en' ? root : html.getAttribute('data-home') || root;
   var T = LANG === 'de' ? {
-    requested: 'Falls du bei uns gekauft hast, ist der Link per E-Mail unterwegs.',
-    requestBusy: 'Gerade sind viele Anfragen da. Bitte versuch es etwas später noch einmal. Dein Schlüssel steht auch in deiner Kauf-Mail.',
+    requested: 'Wenn es zu dieser Adresse einen Kauf gibt, ist die Mail unterwegs. Kommt nichts an, schau im Spam-Ordner, nimm den Schlüssel aus deiner Kauf-Mail oder schreib uns.',
+    requestBusy: 'Gerade sind viele Anfragen da. Bitte versuch es in 10 Minuten noch einmal. Klappt es dann nicht, geht es voraussichtlich spätestens morgen um diese Zeit weiter. Dein Schlüssel steht auch in deiner Kauf-Mail.',
     requestFailed: 'Gerade klappt der Versand nicht. Bitte versuche es gleich noch einmal oder nutze den Support.',
     bought: 'Gekauft. Gehört jetzt dir.', order: 'Deine Bestellung ist da.', license: ' Lizenz', licenses: ' Lizenzen',
     mailed: 'Schlüssel und Beleg sind per E-Mail unterwegs.', mailLater: 'Deine Lizenzen sind bereit. Die Schlüssel-Mail folgt; den Beleg schickt Paddle.',
@@ -35,8 +35,8 @@
     unreachable: 'Deine Sammlung ist gerade nicht erreichbar. Bitte nutze deine Kauf-Mail oder versuche es erneut.',
     start: 'Öffne den persönlichen Link aus deiner Kauf-Mail. Oder fordere ihn hier an.'
   } : {
-    requested: 'If you bought from us, the link is on its way by email.',
-    requestBusy: 'There are many requests right now. Please try again a little later. Your key is also in your purchase email.',
+    requested: 'If there is a purchase for this address, the email is on its way. If nothing arrives, check your spam folder, use the key from your purchase email or write to us.',
+    requestBusy: 'There are many requests right now. Please try again in 10 minutes. If that does not work, it should work again by this time tomorrow. Your key is also in your purchase email.',
     requestFailed: 'Sending does not work right now. Please try again in a moment or contact support.',
     bought: 'Purchased. It\'s yours now.', order: 'Your order is here.', license: ' license', licenses: ' licenses',
     mailed: 'Your key and receipt are on their way by email.', mailLater: 'Your licenses are ready. The key email follows; Paddle sends the receipt.',
