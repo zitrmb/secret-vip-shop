@@ -3015,24 +3015,24 @@
         "zh-CN": "不联网也能使用吗？"
       },
       "answer": {
-        "de": "Ja. Zum Aktivieren brauchst du einmal kurz Internet. Danach bestätigt das Plugin deine Lizenz etwa alle 30 Tage online. Klappt das gerade nicht, läuft es noch 14 Tage ohne Verbindung weiter. Verbinde dich in dieser Zeit einmal mit dem Internet und öffne das Plugin.",
-        "en": "Yes. You need internet once, briefly, to activate. After that the plugin confirms your license online about every 30 days. If that is not possible, it keeps working for 14 more days without a connection. Connect to the internet once during that time and open the plugin.",
-        "fr": "Oui. Une brève connexion est nécessaire pour l'activation. Ensuite, le plug-in vérifie la licence en ligne environ tous les 30 jours. Si ce n'est pas possible, il fonctionne encore 14 jours sans connexion. Connectez-vous une fois et ouvrez le plug-in pendant ce délai.",
-        "es": "Sí. Necesitas conectarte brevemente para activarlo. Después, el complemento comprueba la licencia en línea aproximadamente cada 30 días. Si no puede hacerlo, sigue funcionando 14 días más sin conexión. Conéctate una vez y abre el complemento durante ese plazo.",
-        "ja": "はい。有効化時に短時間の接続が必要です。その後は約30日ごとにオンラインでライセンスを確認します。接続できない場合も、さらに14日間使えます。その期間内に一度接続してプラグインを開いてください。",
-        "pt-BR": "Sim. Você precisa de uma conexão breve para ativar. Depois, o plugin confirma sua licença pela internet aproximadamente a cada 30 dias. Se não conseguir, continua funcionando por mais 14 dias sem conexão. Conecte-se uma vez e abra o plugin dentro desse prazo.",
-        "zh-CN": "可以。激活时需要短暂联网。之后插件大约每30天联网确认一次许可证。如果无法联网，还能继续离线使用14天。请在这段时间内联网一次并打开插件。"
+        "de": "Ja. Zum Aktivieren brauchst du einmal kurz Internet. Danach bestätigt das Plugin deine Lizenz etwa alle 30 Tage online. Klappt das gerade nicht, läuft es noch bis zu einem Jahr ohne Verbindung weiter. Öffne das Plugin in dieser Zeit einmal mit Internetverbindung.",
+        "en": "Yes. You need internet once, briefly, to activate. After that the plugin confirms your license online about every 30 days. If that is not possible, it keeps working without a connection for up to one more year. Open the plugin once while you are online during that time.",
+        "fr": "Oui. Une brève connexion est nécessaire pour l'activation. Ensuite, le plug-in vérifie la licence en ligne environ tous les 30 jours. Si ce n'est pas possible, il continue de fonctionner sans connexion pendant un an au maximum. Pendant ce délai, ouvrez une fois le plug-in en étant connecté à Internet.",
+        "es": "Sí. Necesitas conectarte brevemente para activarlo. Después, el complemento comprueba la licencia en línea aproximadamente cada 30 días. Si no puede hacerlo, sigue funcionando hasta un año más sin conexión. Abre el complemento una vez con conexión a internet durante ese plazo.",
+        "ja": "はい。有効化時に短時間の接続が必要です。その後は約30日ごとにオンラインでライセンスを確認します。接続できない場合も、さらに最長1年間使えます。その期間内に一度、インターネットに接続した状態でプラグインを開いてください。",
+        "pt-BR": "Sim. Você precisa de uma conexão breve para ativar. Depois, o plugin confirma sua licença pela internet aproximadamente a cada 30 dias. Se não conseguir, continua funcionando por até mais um ano sem conexão. Abra o plugin uma vez conectado à internet dentro desse prazo.",
+        "zh-CN": "可以。激活时需要短暂联网。之后插件大约每30天联网确认一次许可证。如果无法联网，最长还能继续离线使用一年。请在这段时间内联网并打开一次插件。"
       },
       "terms": {
         "de": [
           "offline",
           "ohne internet",
-          "14 tage"
+          "ein jahr"
         ],
         "en": [
           "offline",
           "without internet",
-          "14 days"
+          "one year"
         ],
         "fr": [
           "Le plug-in fonctionne-t-il sans Internet ?"
@@ -3761,13 +3761,13 @@
         "zh-CN": "Secret Analyser 可以离线使用吗？"
       },
       "answer": {
-        "de": "Secret Analyser braucht keine Lizenz, die online bestätigt werden muss. Die Offline-Frist von 14 Tagen gilt nur für gekaufte Lizenzen.",
-        "en": "Secret Analyser does not need a license that has to be confirmed online. The 14-day offline period only applies to purchased licenses.",
-        "fr": "Secret Analyser n'a pas besoin d'une licence à confirmer en ligne. La période hors ligne de 14 jours concerne uniquement les licences achetées.",
-        "es": "Secret Analyser no necesita una licencia que se confirme en línea. El plazo de 14 días sin conexión solo corresponde a licencias compradas.",
-        "ja": "オンラインで確認するライセンスは必要ありません。オフラインで14日間という期間は、購入したライセンスだけに適用されます。",
-        "pt-BR": "O Secret Analyser não precisa de uma licença confirmada pela internet. O prazo de 14 dias sem conexão vale apenas para licenças compradas.",
-        "zh-CN": "Secret Analyser 不需要在线确认的许可证。14 天离线期限只适用于购买的许可证。"
+        "de": "Secret Analyser braucht keine Lizenz, die online bestätigt werden muss. Eine Offline-Frist gibt es nur bei gekauften Lizenzen.",
+        "en": "Secret Analyser does not need a license that has to be confirmed online. Only purchased licenses have an offline period.",
+        "fr": "Secret Analyser n'a pas besoin d'une licence à confirmer en ligne. Seules les licences achetées ont une période hors ligne.",
+        "es": "Secret Analyser no necesita una licencia que se confirme en línea. Solo las licencias compradas tienen un plazo sin conexión.",
+        "ja": "オンラインで確認するライセンスは必要ありません。オフラインの期限があるのは、購入したライセンスだけです。",
+        "pt-BR": "O Secret Analyser não precisa de uma licença confirmada pela internet. Só licenças compradas têm um prazo sem conexão.",
+        "zh-CN": "Secret Analyser 不需要在线确认的许可证。只有购买的许可证才有离线期限。"
       },
       "terms": {
         "de": [
@@ -4663,6 +4663,222 @@
       }
     },
     {
+      "id": "sfe4-refund",
+      "product": "SecretFutureEQ4",
+      "sources": [
+        "site/refund/index.html"
+      ],
+      "question": {
+        "de": "Kann ich mein Geld zurückbekommen?",
+        "en": "Can I get my money back?",
+        "fr": "Puis-je être remboursé ?",
+        "es": "¿Puedo recuperar mi dinero?",
+        "ja": "返金してもらえますか？",
+        "pt-BR": "Posso receber meu dinheiro de volta?",
+        "zh-CN": "可以退款吗？"
+      },
+      "answer": {
+        "de": "Ja, innerhalb von 14 Tagen ab dem Kaufdatum. So geht es: https://secret-audio.com/de/refund/",
+        "en": "Yes, within 14 days of the purchase date. How it works: https://secret-audio.com/refund/",
+        "fr": "Oui, dans les 14 jours suivant la date d’achat. Comment faire : https://secret-audio.com/refund/",
+        "es": "Sí, en los 14 días posteriores a la fecha de compra. Cómo funciona: https://secret-audio.com/refund/",
+        "ja": "はい、購入日から14日以内なら可能です。返金の手順：https://secret-audio.com/refund/",
+        "pt-BR": "Sim, em até 14 dias após a data da compra. Como funciona: https://secret-audio.com/refund/",
+        "zh-CN": "可以，自购买之日起 14 天内。退款方法：https://secret-audio.com/refund/"
+      },
+      "terms": {
+        "de": [
+          "Geld zurück",
+          "Rückgabe",
+          "Erstattung"
+        ],
+        "en": [
+          "money back",
+          "refund"
+        ],
+        "fr": [
+          "remboursement"
+        ],
+        "es": [
+          "reembolso"
+        ],
+        "ja": [
+          "返金"
+        ],
+        "pt-BR": [
+          "reembolso"
+        ],
+        "zh-CN": [
+          "退款"
+        ]
+      }
+    },
+    {
+      "id": "sfe4-trial",
+      "product": "SecretFutureEQ4",
+      "sources": [
+        "site/plugins/future-eq-4/index.html"
+      ],
+      "question": {
+        "de": "Wie funktioniert der kostenlose Test?",
+        "en": "How does the free trial work?",
+        "fr": "Comment fonctionne l’essai gratuit ?",
+        "es": "¿Cómo funciona la prueba gratuita?",
+        "ja": "無料体験はどのような仕組みですか？",
+        "pt-BR": "Como funciona o teste grátis?",
+        "zh-CN": "免费试用是怎样的？"
+      },
+      "answer": {
+        "de": "14 Tage, ohne Konto und ohne Zahlungsdaten. Danach läuft der Ton unverändert durch, deine Einstellungen bleiben.",
+        "en": "14 days, with no account and no payment details. After that the sound passes through unchanged and your settings stay.",
+        "fr": "14 jours, sans compte ni coordonnées de paiement. Ensuite, le son passe sans modification et vos réglages sont conservés.",
+        "es": "14 días, sin cuenta ni datos de pago. Después, el sonido pasa sin cambios y tus ajustes se conservan.",
+        "ja": "14日間、アカウントも支払い情報も不要です。終了後は音が変化せずにそのまま通り、設定は残ります。",
+        "pt-BR": "14 dias, sem conta e sem dados de pagamento. Depois, o som passa sem alterações e suas configurações são mantidas.",
+        "zh-CN": "14 天，无需账户，也无需付款信息。试用结束后，声音会原样通过，你的设置会保留。"
+      },
+      "terms": {
+        "de": [
+          "testen",
+          "Testversion",
+          "Demo"
+        ],
+        "en": [
+          "trial",
+          "demo"
+        ],
+        "fr": [
+          "essai",
+          "démo"
+        ],
+        "es": [
+          "prueba",
+          "demo"
+        ],
+        "ja": [
+          "体験版"
+        ],
+        "pt-BR": [
+          "teste",
+          "demo"
+        ],
+        "zh-CN": [
+          "试用"
+        ]
+      }
+    },
+    {
+      "id": "sfe4-price",
+      "product": "SecretFutureEQ4",
+      "sources": [
+        "site/pricing/index.html"
+      ],
+      "question": {
+        "de": "Was kostet Secret Future EQ 4?",
+        "en": "What does Secret Future EQ 4 cost?",
+        "fr": "Combien coûte Secret Future EQ 4 ?",
+        "es": "¿Cuánto cuesta Secret Future EQ 4?",
+        "ja": "Secret Future EQ 4の価格は？",
+        "pt-BR": "Quanto custa o Secret Future EQ 4?",
+        "zh-CN": "Secret Future EQ 4 多少钱？"
+      },
+      "answer": {
+        "de": "Du zahlst einmal, kein Abo. Den aktuellen Preis zeigt der Shop: https://secret-audio.com/de/pricing/",
+        "en": "One payment, no subscription. The current price is in the shop: https://secret-audio.com/pricing/",
+        "fr": "Un seul paiement, sans abonnement. Le prix actuel est dans la boutique : https://secret-audio.com/pricing/",
+        "es": "Un solo pago, sin suscripción. El precio actual está en la tienda: https://secret-audio.com/pricing/",
+        "ja": "お支払いは1回だけで、サブスクリプションではありません。現在の価格はショップでご確認ください：https://secret-audio.com/pricing/",
+        "pt-BR": "Um único pagamento, sem assinatura. O preço atual está na loja: https://secret-audio.com/pricing/",
+        "zh-CN": "一次付款，无需订阅。当前价格请见商店：https://secret-audio.com/pricing/"
+      },
+      "terms": {
+        "de": [
+          "Preis",
+          "Abo"
+        ],
+        "en": [
+          "price",
+          "subscription"
+        ],
+        "fr": [
+          "prix",
+          "abonnement"
+        ],
+        "es": [
+          "precio",
+          "suscripción"
+        ],
+        "ja": [
+          "価格",
+          "サブスクリプション"
+        ],
+        "pt-BR": [
+          "preço",
+          "assinatura"
+        ],
+        "zh-CN": [
+          "价格",
+          "订阅"
+        ]
+      }
+    },
+    {
+      "id": "sfe4-after-purchase",
+      "product": "SecretFutureEQ4",
+      "sources": [
+        "site/pricing/index.html",
+        "site/download/index.html"
+      ],
+      "question": {
+        "de": "Was passiert nach dem Kauf?",
+        "en": "What happens after I buy?",
+        "fr": "Que se passe-t-il après l’achat ?",
+        "es": "¿Qué pasa después de la compra?",
+        "ja": "購入後はどうなりますか？",
+        "pt-BR": "O que acontece depois da compra?",
+        "zh-CN": "购买后会怎样？"
+      },
+      "answer": {
+        "de": "Der Lizenzschlüssel kommt direkt nach dem Kauf per E-Mail. Lade den Installer, öffne im Plugin Settings, dann License, und gib E-Mail und Schlüssel ein.",
+        "en": "You get your license key by email right after the purchase. Download the installer, open Settings in the plugin, then License, and enter your email and key.",
+        "fr": "Vous recevez votre clé de licence par e-mail juste après l’achat. Téléchargez le programme d’installation, ouvrez Settings dans le plug-in, puis License, et saisissez votre e-mail et la clé.",
+        "es": "Recibes tu clave de licencia por correo justo después de la compra. Descarga el instalador, abre Settings en el complemento, luego License, e introduce tu correo y la clave.",
+        "ja": "購入後すぐにライセンスキーがメールで届きます。インストーラーをダウンロードし、プラグインでSettings、Licenseの順に開いて、メールアドレスとキーを入力してください。",
+        "pt-BR": "Você recebe sua chave de licença por e-mail logo após a compra. Baixe o instalador, abra Settings no plugin, depois License, e digite seu e-mail e a chave.",
+        "zh-CN": "购买后，许可证密钥会立即通过电子邮件发送给你。下载安装程序，在插件中打开 Settings，然后打开 License，输入你的邮箱和密钥。"
+      },
+      "terms": {
+        "de": [
+          "Lizenzschlüssel",
+          "aktivieren"
+        ],
+        "en": [
+          "license key",
+          "activate"
+        ],
+        "fr": [
+          "clé de licence",
+          "activer"
+        ],
+        "es": [
+          "clave de licencia",
+          "activar"
+        ],
+        "ja": [
+          "ライセンスキー",
+          "有効化"
+        ],
+        "pt-BR": [
+          "chave de licença",
+          "ativar"
+        ],
+        "zh-CN": [
+          "许可证密钥",
+          "激活"
+        ]
+      }
+    },
+    {
       "id": "sfe4-windows-smartscreen",
       "product": "SecretFutureEQ4",
       "sources": [
@@ -4678,49 +4894,42 @@
         "zh-CN": "启动 Secret Future EQ 4 安装程序时，Windows 显示“Windows 已保护你的电脑”。该怎么办？"
       },
       "answer": {
-        "de": "Da unser Windows-Installer noch nicht digital signiert ist, kann Windows SmartScreen zuerst nachfragen. Klicke auf „Weitere Informationen“ und dann auf „Trotzdem ausführen“. Mach das nur mit der Datei, die du über den Download-Link aus deinem Kauf oder von der offiziellen Download-Seite geladen hast.",
-        "en": "Because our Windows installer is not digitally signed yet, Windows SmartScreen may ask first. Click “More info”, then “Run anyway”. Only do this with the file you got from the download link provided with your purchase or from the official download page.",
-        "fr": "Comme notre programme d’installation Windows n’est pas encore signé numériquement, Windows SmartScreen peut d’abord demander une confirmation. Cliquez sur « Informations complémentaires », puis sur « Exécuter quand même ». Faites-le uniquement avec le fichier obtenu via le lien de téléchargement reçu après votre achat ou depuis la page de téléchargement officielle.",
-        "es": "Como nuestro instalador de Windows aún no tiene firma digital, Windows SmartScreen puede preguntar primero. Haz clic en «Más información» y luego en «Ejecutar de todas formas». Hazlo solo con el archivo del enlace de descarga que recibiste con tu compra o de la página de descarga oficial.",
-        "ja": "Windows版インストーラーにはまだデジタル署名がないため、Windows SmartScreenが確認を求めることがあります。「詳細情報」をクリックしてから「実行」をクリックしてください。購入時に受け取ったダウンロードリンク、または公式ダウンロードページから入手したファイルの場合だけ実行してください。",
-        "pt-BR": "Como nosso instalador para Windows ainda não tem assinatura digital, o Windows SmartScreen pode perguntar primeiro. Clique em “Mais informações” e depois em “Executar assim mesmo”. Faça isso apenas com o arquivo do link de download recebido na compra ou da página oficial de download.",
-        "zh-CN": "由于我们的 Windows 安装程序尚未进行数字签名，Windows SmartScreen 可能会先询问。点击“更多信息”，然后点击“仍要运行”。仅对通过购买时收到的下载链接或官方下载页面获得的文件这样操作。"
+        "de": "Diese Meldung zeigt Windows, wenn es ein Programm nicht kennt. Unser Windows-Installer ist noch nicht digital signiert, deshalb kann Windows nicht prüfen, von wem er stammt. Nimm nur die Datei von unserer Download-Seite oder aus dem Download-Link zu deinem Kauf. Schreib uns an support@secret-audio.com, wir helfen dir.",
+        "en": "Windows shows this message when it does not know a program. Our Windows installer is not digitally signed yet, so Windows cannot check who it comes from. Only use the file from our download page or from the download link you got with your purchase. Write to us at support@secret-audio.com, we will help you.",
+        "fr": "Windows affiche ce message lorsqu’il ne connaît pas un programme. Notre programme d’installation Windows n’est pas encore signé numériquement, Windows ne peut donc pas vérifier d’où il vient. Utilisez uniquement le fichier de notre page de téléchargement ou du lien reçu avec votre achat. Écrivez-nous à support@secret-audio.com, nous vous aiderons.",
+        "es": "Windows muestra este mensaje cuando no conoce un programa. Nuestro instalador de Windows aún no tiene firma digital, así que Windows no puede comprobar de quién procede. Usa solo el archivo de nuestra página de descarga o del enlace que recibiste con tu compra. Escríbenos a support@secret-audio.com, te ayudamos.",
+        "ja": "このメッセージは、Windowsが認識していないプログラムに表示されます。Windows版インストーラーにはまだデジタル署名がないため、Windowsは提供元を確認できません。公式ダウンロードページ、または購入時に受け取ったダウンロードリンクのファイルだけを使用してください。support@secret-audio.com までご連絡ください。サポートいたします。",
+        "pt-BR": "O Windows mostra esta mensagem quando não conhece um programa. Nosso instalador para Windows ainda não tem assinatura digital, por isso o Windows não consegue verificar de quem ele vem. Use apenas o arquivo da nossa página de download ou do link recebido na compra. Escreva para support@secret-audio.com, nós ajudamos.",
+        "zh-CN": "当 Windows 不认识某个程序时，会显示此消息。我们的 Windows 安装程序尚未进行数字签名，因此 Windows 无法确认它来自谁。请只使用官方下载页面或购买时收到的下载链接中的文件。请写信至 support@secret-audio.com，我们会帮助你。"
       },
       "terms": {
         "de": [
           "Der Computer wurde durch Windows geschützt",
-          "SmartScreen",
-          "Trotzdem ausführen"
+          "SmartScreen"
         ],
         "en": [
           "Windows protected your PC",
-          "SmartScreen",
-          "Run anyway"
+          "SmartScreen"
         ],
         "fr": [
           "Windows a protégé votre ordinateur",
-          "SmartScreen",
-          "Exécuter quand même"
+          "SmartScreen"
         ],
         "es": [
           "Windows protegió su PC",
-          "SmartScreen",
-          "Ejecutar de todas formas"
+          "SmartScreen"
         ],
         "ja": [
           "WindowsによってPCが保護されました",
-          "SmartScreen",
-          "実行"
+          "SmartScreen"
         ],
         "pt-BR": [
           "O Windows protegeu o computador",
-          "SmartScreen",
-          "Executar assim mesmo"
+          "SmartScreen"
         ],
         "zh-CN": [
           "Windows 已保护你的电脑",
-          "SmartScreen",
-          "仍要运行"
+          "SmartScreen"
         ]
       }
     },
@@ -4740,13 +4949,13 @@
         "zh-CN": "Windows 阻止了 Secret Future EQ 4，或者我的音乐软件找不到它。可能是什么原因？"
       },
       "answer": {
-        "de": "Unter Windows 11 kann die intelligente App-Steuerung (Smart App Control) Programme und Plugins ohne digitale Signatur sperren. Anders als bei SmartScreen gibt es hier kein „Trotzdem ausführen“. Sieh in Windows-Sicherheit unter App- und Browsersteuerung nach, ob sie eingeschaltet ist. Das Abschalten verringert den Schutz des ganzen Computers. Schreib uns im Zweifel zuerst an support@secret-audio.com, wir helfen dir.",
-        "en": "On Windows 11, Smart App Control can block programs and plugins without a digital signature. Unlike SmartScreen, there is no “Run anyway” here. In Windows Security, check under App & browser control whether it is turned on. Turning it off lowers the protection of the whole computer. If in doubt, write to us first at support@secret-audio.com, we will help you.",
-        "fr": "Sous Windows 11, le contrôle intelligent des applications (Smart App Control) peut bloquer les programmes et plug-ins sans signature numérique. Contrairement à SmartScreen, il n’y a pas ici de bouton « Exécuter quand même ». Dans Sécurité Windows, vérifiez sous Contrôle des applications et du navigateur s’il est activé. Le désactiver réduit la protection de tout l’ordinateur. En cas de doute, écrivez-nous d’abord à support@secret-audio.com, nous vous aiderons.",
-        "es": "En Windows 11, el control inteligente de aplicaciones (Smart App Control) puede bloquear programas y complementos sin firma digital. A diferencia de SmartScreen, aquí no hay «Ejecutar de todas formas». En Seguridad de Windows, comprueba en Control de aplicaciones y navegador si está activado. Desactivarlo reduce la protección de todo el equipo. Si tienes dudas, escríbenos primero a support@secret-audio.com, te ayudamos.",
-        "ja": "Windows 11では、スマート アプリ コントロール (Smart App Control) がデジタル署名のないプログラムやプラグインをブロックすることがあります。SmartScreenと違い、ここには「実行」ボタンはありません。Windows セキュリティの「アプリとブラウザーの制御」で有効になっているか確認してください。無効にするとコンピューター全体の保護が弱まります。迷ったときは、まず support@secret-audio.com までご連絡ください。サポートいたします。",
-        "pt-BR": "No Windows 11, o Controle Inteligente de Aplicativos (Smart App Control) pode bloquear programas e plugins sem assinatura digital. Diferente do SmartScreen, aqui não há “Executar assim mesmo”. Em Segurança do Windows, verifique em Controle de aplicativos e do navegador se ele está ativado. Desativá-lo reduz a proteção de todo o computador. Em caso de dúvida, escreva primeiro para support@secret-audio.com, nós ajudamos.",
-        "zh-CN": "在 Windows 11 上，智能应用控制 (Smart App Control) 可能会阻止没有数字签名的程序和插件。与 SmartScreen 不同，这里没有“仍要运行”按钮。请在 Windows 安全中心的“应用和浏览器控制”中查看它是否已开启。关闭它会降低整台电脑的保护。如有疑问，请先写信至 support@secret-audio.com，我们会帮助你。"
+        "de": "Unter Windows 11 kann die intelligente App-Steuerung (Smart App Control) Programme und Plugins ohne digitale Signatur sperren. Unser Windows-Installer ist noch nicht digital signiert, deshalb kann das auch Secret Future EQ 4 treffen. Lass diesen Schutz an und schreib uns an support@secret-audio.com, wir helfen dir.",
+        "en": "On Windows 11, Smart App Control can block programs and plugins without a digital signature. Our Windows installer is not digitally signed yet, so this can also affect Secret Future EQ 4. Leave this protection on and write to us at support@secret-audio.com, we will help you.",
+        "fr": "Sous Windows 11, le contrôle intelligent des applications (Smart App Control) peut bloquer les programmes et plug-ins sans signature numérique. Notre programme d’installation Windows n’est pas encore signé numériquement, cela peut donc aussi concerner Secret Future EQ 4. Laissez cette protection activée et écrivez-nous à support@secret-audio.com, nous vous aiderons.",
+        "es": "En Windows 11, el control inteligente de aplicaciones (Smart App Control) puede bloquear programas y complementos sin firma digital. Nuestro instalador de Windows aún no tiene firma digital, así que esto también puede afectar a Secret Future EQ 4. Deja esta protección activada y escríbenos a support@secret-audio.com, te ayudamos.",
+        "ja": "Windows 11では、スマート アプリ コントロール (Smart App Control) がデジタル署名のないプログラムやプラグインをブロックすることがあります。Windows版インストーラーにはまだデジタル署名がないため、Secret Future EQ 4もブロックされることがあります。この保護は有効のままにして、support@secret-audio.com までご連絡ください。サポートいたします。",
+        "pt-BR": "No Windows 11, o Controle Inteligente de Aplicativos (Smart App Control) pode bloquear programas e plugins sem assinatura digital. Nosso instalador para Windows ainda não tem assinatura digital, então isso também pode afetar o Secret Future EQ 4. Deixe essa proteção ativada e escreva para support@secret-audio.com, nós ajudamos.",
+        "zh-CN": "在 Windows 11 上，智能应用控制 (Smart App Control) 可能会阻止没有数字签名的程序和插件。我们的 Windows 安装程序尚未进行数字签名，因此 Secret Future EQ 4 也可能受到影响。请保持此保护开启，并写信至 support@secret-audio.com，我们会帮助你。"
       },
       "terms": {
         "de": [

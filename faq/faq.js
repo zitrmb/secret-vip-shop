@@ -25,7 +25,21 @@
   // than the line it wraps after each run of slashes and before each dot (<wbr>, the text stays the same) instead of
   // cutting a word. The block is the whole word around the address. build_help_pages.py builds the help pages the same way.
   const urlPattern = /(\S*?)(https?:\/\/\S+?)([.,;:!?)]*)(?=\s|$)/g;
+  // "How it works: https://secret-audio.com/refund/" becomes a link on the words before the colon, like on the help pages.
+  const ownPattern = /([^\s.!?。][^.!?。]*?)\s*[:：]\s*(https:\/\/secret-audio\.com\/\S*)/g;
   function answerNodes(text) {
+    const nodes = [];
+    let at = 0;
+    for (const match of text.matchAll(ownPattern)) {
+      const link = document.createElement('a');
+      link.href = match[2];
+      link.textContent = match[1];
+      nodes.push(...addressNodes(text.slice(at, match.index)), link);
+      at = match.index + match[0].length;
+    }
+    return nodes.concat(addressNodes(text.slice(at)));
+  }
+  function addressNodes(text) {
     const nodes = [];
     let at = 0;
     for (const match of text.matchAll(urlPattern)) {
